@@ -11,10 +11,13 @@ provider revision can never move published history.
 """
 import json
 import math
+from datetime import date
 
 from capped_index import capped_weights
 
 CAP = 0.10
+# Longest normal gap between a stock's last close and a reset's price date (holidays, weekends).
+MAX_CLOSE_GAP_DAYS = 7
 
 
 def positive(value):
@@ -107,6 +110,25 @@ def walk(base, calendar, due, prices_on, fx_on, holdings_for, deferred=()):
         values[day] = (level(entry, prices, fx, 'fs'), level(entry, prices, fx, 'ts'))
         prev = day
     return entry, new_resets, values
+
+
+def check_reset_prices(price_date, closes_by_ticker):
+    """Stop a reset priced on `price_date` unless every stock's price comes from its own closes.
+
+    closes_by_ticker: {ticker: dates of the daily closes Yahoo returned, without today's live price}.
+    A missing history would otherwise freeze the previous reset's price into the ledger for good
+    (1 Dec 2026: no Zetwerk history, so the 138.25 kept from the 2 Nov reset stood in for the
+    30 Nov close of 194.27).
+    A stock whose first close is after `price_date` was not trading yet and keeps its last price.
+    """
+    for ticker, dates in sorted(closes_by_ticker.items()):
+        before = [d for d in dates if d <= price_date]
+        if dates and not before:
+            continue
+        if not before or (date.fromisoformat(price_date) - date.fromisoformat(max(before))).days > MAX_CLOSE_GAP_DAYS:
+            last = max(before) if before else 'none'
+            raise RuntimeError(f'No close for {ticker} near {price_date} (last close: {last}); the reset '
+                               'waits for the next run; retaining last-good feed')
 
 
 def due_resets(after, calendar, change_dates):

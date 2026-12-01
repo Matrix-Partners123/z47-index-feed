@@ -40,6 +40,24 @@ class DueResetTests(unittest.TestCase):
                                ('2026-11-03', 'Constituent change'), ('2026-12-01', 'Monthly reset')])
 
 
+class ResetPriceTests(unittest.TestCase):
+    def test_closes_on_or_just_before_the_price_date_pass(self):
+        cap_ledger.check_reset_prices('2026-11-26', {'ETERNAL.NS': ['2026-11-25', '2026-11-26'],
+                                                     'FRSH': ['2026-11-24', '2026-11-25']})  # Thanksgiving
+
+    def test_a_stock_with_no_history_stops_the_reset(self):
+        # 1 Dec 2026: Yahoo returned only Zetwerk's live price.
+        with self.assertRaisesRegex(RuntimeError, r'No close for ZETWERK\.NS near 2026-11-30 \(last close: none\)'):
+            cap_ledger.check_reset_prices('2026-11-30', {'ETERNAL.NS': ['2026-11-30'], 'ZETWERK.NS': []})
+
+    def test_a_history_that_stops_early_stops_the_reset(self):
+        with self.assertRaisesRegex(RuntimeError, r'last close: 2026-11-20'):
+            cap_ledger.check_reset_prices('2026-11-30', {'ZETWERK.NS': ['2026-11-19', '2026-11-20']})
+
+    def test_a_stock_not_trading_yet_keeps_its_last_price(self):
+        cap_ledger.check_reset_prices('2026-10-30', {'ZETWERK.NS': ['2026-11-02', '2026-11-03']})
+
+
 class WalkTests(unittest.TestCase):
     def setUp(self):
         self.base, self.holdings = toy_base()
@@ -115,7 +133,7 @@ class LiveLedgerTests(unittest.TestCase):
 class BuildTests(unittest.TestCase):
     """Full offline builds across the 2 Nov monthly reset."""
 
-    def build(self, now, prices, n500_prev=None):
+    def build(self, now, prices, n500_prev=None, no_history=()):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.dir = Path(tmp.name)
@@ -129,6 +147,8 @@ class BuildTests(unittest.TestCase):
         days = sorted(prices)
         fetched = {tk: ({'regularMarketPrice': prices[days[-1]].get(tk, 100.0), '_prev': 100.0},
                         [(d, prices[d].get(tk, 100.0)) for d in days]) for tk in holdings}
+        for tk in no_history:  # Yahoo sent only the live price
+            fetched[tk] = (fetched[tk][0], fetched[tk][1][-1:])
         fetched[feed.N500_YF] = ({'regularMarketPrice': 21500.0, '_prev': n500_prev},
                                  [(d, 21500.0) for d in days])
         fetched['INR=X'] = ({}, [(d, 90.0) for d in days])
@@ -168,6 +188,16 @@ class BuildTests(unittest.TestCase):
         monthly = json.loads((self.dir / 'monthly.json').read_text())
         october = next(m for m in monthly if m['month'] == '2026-10')
         self.assertEqual((october['status'], october['end_price_date']), ('complete', '2026-10-30'))
+
+    def test_reset_waits_for_a_stock_whose_history_is_missing(self):
+        prices = {'2026-10-23': {}, '2026-10-30': {'ZETWERK.NS': 163.0}, '2026-11-02': {'ZETWERK.NS': 159.0}}
+        with self.assertRaisesRegex(RuntimeError, r'ZETWERK\.NS near 2026-10-30'):
+            self.build((2026, 11, 2, 9, 31), prices, n500_prev=21400.0, no_history=['ZETWERK.NS'])
+        self.assertEqual([e['effective_date'] for e in cap_ledger.load(self.dir / 'ledger.json')], ['2026-10-26'])
+        self.assertFalse((self.dir / 'out.json').exists())
+        # The next run gets the history and prices the reset at the real close.
+        _, ledger, _ = self.build((2026, 11, 2, 9, 46), prices, n500_prev=21400.0)
+        self.assertEqual(ledger[-1]['holdings']['ZETWERK.NS']['price'], 163.0)
 
     def test_reset_waits_when_today_is_a_holiday(self):
         prices = {'2026-10-23': {}, '2026-10-30': {'ETERNAL.NS': 130.0}, '2026-11-02': {'ETERNAL.NS': 130.0}}

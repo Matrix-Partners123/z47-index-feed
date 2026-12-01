@@ -1049,11 +1049,18 @@ def main():
                        "fs": shares.get("fs"), "ts": shares.get("ts")}
         return out
 
+    deferred = () if traded_today else (today_iso,)
+    # A reset freezes its prices, so each must be a real close (see check_reset_prices).
+    closes = {tk: [d for d, _ in fetched.get(tk, ({}, []))[1] if d < today_iso] for tk in tickers + held}
+    for day in due:
+        if day not in deferred:
+            cap_ledger.check_reset_prices(max(d for d in calendar if d < day), closes)
+
     entry, new_resets, values = cap_ledger.walk(
         base, calendar, due,
         lambda day: {tk: ff[tk].get(day) for tk in tickers + held},
         fx_by_day.get, holdings_for,
-        deferred=() if traded_today else (today_iso,))
+        deferred=deferred)
     sessions = [d for d in calendar if d > ANCHOR_DATE]
     if set(entry["holdings"]) != set(tickers):
         raise RuntimeError("COMPANIES differs from the cap ledger: add the constituent event "
