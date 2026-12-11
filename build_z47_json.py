@@ -122,6 +122,7 @@ CAP_LEDGER = os.path.join(ROOT, "data", "rebalances", "cap-ledger.json")
 MONTHLY_JSON = os.path.join(DATA_DIR, "monthly-takeaways.json")
 # Every daily close a run has seen, by Yahoo symbol: fills sessions Yahoo's history leaves out.
 CLOSES_JSON = os.path.join(ROOT, "data", "closes.json")
+CONSTITUENT_CLOSES_JSON = os.path.join(ROOT, "data", "constituent-closes.json")
 
 # ── Constituents (26 Oct 2026 rebalance: Zetwerk replaces Turtlemint) ────────
 # Counts: Consumer 21 | Fintech 11 | SaaS/AI 8 | B2B 7 = 47
@@ -553,6 +554,20 @@ def ffill_on_calendar(series, calendar):
 
 def r2(x, n=2):
     return round(x, n) if x is not None else None
+
+
+def write_constituent_closes(fetched, hist_rows, constituents, today_iso, generated_at):
+    """Daily closes of today's constituents on the index calendar, up to the previous session (the page
+    uses the live price for today), for the page's custom-range Top Movers (11 Dec 2026). The same series
+    their returns use (NSE's official closes, gap-filled; US names in USD), carried forward over missing
+    sessions and never before listing (null until then)."""
+    calendar = [r["date"] for r in hist_rows if r["date"] < today_iso]
+    closes = {}
+    for c in constituents:
+        on = ffill_on_calendar(fetched.get(yf_ticker(c), ({}, []))[1], calendar)
+        closes[c["ticker"]] = [r2(on.get(d)) for d in calendar]
+    with open(CONSTITUENT_CLOSES_JSON, "w") as f:
+        json.dump({"generated_at": generated_at, "dates": calendar, "closes": closes}, f, separators=(",", ":"))
 
 
 # ── Table mcap: Screener (NSE) → BSE fallback → Yahoo (NASDAQ / last resort) ─
@@ -1293,6 +1308,10 @@ def main():
         json.dump(out, f, indent=2)
     with open(MONTHLY_JSON, "w") as f:
         json.dump(monthly_takeaways(hist_rows, today_iso), f, indent=2)
+    try:  # an extra for the page; never fail the feed over it
+        write_constituent_closes(fetched, hist_rows, constituents, today_iso, out["meta"]["generated_at"])
+    except Exception as e:  # noqa: BLE001
+        print("  [warn] constituent-closes.json not written:", e, file=sys.stderr)
 
     # ── Optionally persist: CSV = preserved rows + every session since the
     # last reset; new resets join the ledger in the same commit. ────────────

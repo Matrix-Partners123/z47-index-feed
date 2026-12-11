@@ -46,6 +46,8 @@ jobs:
           git config user.name  "z47-feed-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add z47_index.json z47_history.csv monthly-takeaways.json data/rebalances/cap-ledger.json data/closes.json
+          # Daily closes for the page's custom-range Top Movers; added only if the builder wrote it.
+          if [ -f data/constituent-closes.json ]; then git add data/constituent-closes.json; fi
           if git diff --staged --quiet; then
             echo "No index changes."
           else
