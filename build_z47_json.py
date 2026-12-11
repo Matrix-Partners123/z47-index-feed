@@ -562,12 +562,19 @@ def write_constituent_closes(fetched, hist_rows, constituents, today_iso, genera
     their returns use (NSE's official closes, gap-filled; US names in USD), carried forward over missing
     sessions and never before listing (null until then)."""
     calendar = [r["date"] for r in hist_rows if r["date"] < today_iso]
-    closes = {}
+    closes, own = {}, {}
     for c in constituents:
-        on = ffill_on_calendar(fetched.get(yf_ticker(c), ({}, []))[1], calendar)
+        series = fetched.get(yf_ticker(c), ({}, []))[1]
+        on = ffill_on_calendar(series, calendar)
         closes[c["ticker"]] = [r2(on.get(d)) for d in calendar]
+        if c["exchange"] != "NSE":
+            # US names also on their own sessions, so a range starts at their first close on or after its
+            # start date, as their returns do (1 January is a US holiday; the NSE calendar would carry 31 Dec).
+            pts = sorted((d, v) for d, v in series if d < today_iso and v is not None)
+            own[c["ticker"]] = {"dates": [d for d, _ in pts], "closes": [r2(v) for _, v in pts]}
     with open(CONSTITUENT_CLOSES_JSON, "w") as f:
-        json.dump({"generated_at": generated_at, "dates": calendar, "closes": closes}, f, separators=(",", ":"))
+        json.dump({"generated_at": generated_at, "dates": calendar, "closes": closes, "own": own}, f,
+                  separators=(",", ":"))
 
 
 # ── Table mcap: Screener (NSE) → BSE fallback → Yahoo (NASDAQ / last resort) ─
