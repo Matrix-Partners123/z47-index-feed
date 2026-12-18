@@ -24,15 +24,16 @@
     },
     "benchmark": "NIFTY 500",
     "constituents_priced": 47,
-    "source": "Yahoo (index/history, NSE price/day) + Screener/BSE (NSE mcap) + StockAnalysis\u00d7FX (MMYT/FRSH)",
+    "source": "Yahoo (index/history, NSE price/day) + Screener/BSE (NSE mcap) + StockAnalysis×FX (MMYT/FRSH)",
     "data_source_of_truth": "GirishZ47/z47-dashboard methodology; 10% cap restated from 2026-06-17; 2026-10-26 Zetwerk/Turtlemint rebalance",
     "methodology_flags": [
       "Each constituent is capped at 10% of the index on the first NSE session of every month and at every constituent change, priced at the previous session's close; weights drift between resets. History from 17 Jun 2026 is restated on this basis.",
       "value_mcap is the uncapped total-market-cap series.",
       "From 29 Sep 2026, US holdings are converted to INR using dated USD/INR; a value-neutral transition preserves earlier published history (legacy mixed-currency basis).",
-      "NSE table price/day from Yahoo against NSE's official previous close (Screener fallback); NSE mcap from Screener (BSE fallback); NASDAQ live = StockAnalysis\u00d7USD/INR (Yahoo fallback).",
-      "Mkt Cap emitted as mcap_mn (\u20b9 mn), mcap_cr (\u20b9 cr), mcap_usd_mn (USD mn)."
-    ]
+      "NSE table price/day from Yahoo against NSE's official previous close (Screener fallback); NSE mcap from Screener (BSE fallback); NASDAQ live = StockAnalysis×USD/INR (Yahoo fallback).",
+      "Mkt Cap emitted as mcap_mn (₹ mn), mcap_cr (₹ cr), mcap_usd_mn (USD mn)."
+    ],
+    "preview": "Staging preview of the 21 Dec 2026 rebalance: weights capped at the 18 Dec close; index level unchanged (value-neutral)."
   },
   "index": {
     "value": 143.66,
@@ -3904,7 +3905,7 @@
       "mcap_cr": 396241.8,
       "mcap_usd_mn": 42925.1,
       "detail_url": "/z47-forty-seven/eternal",
-      "index_weight_pct": 10.522048
+      "index_weight_pct": 10.0
     },
     {
       "num": 2,
@@ -3927,7 +3928,7 @@
       "mcap_cr": 154418.4,
       "mcap_usd_mn": 16728.2,
       "detail_url": "/z47-forty-seven/groww",
-      "index_weight_pct": 5.696132
+      "index_weight_pct": 2.445959
     },
     {
       "num": 3,
@@ -3950,7 +3951,7 @@
       "mcap_cr": 58806.3,
       "mcap_usd_mn": 6370.5,
       "detail_url": "/z47-forty-seven/swiggy",
-      "index_weight_pct": 3.919197
+      "index_weight_pct": 4.755257
     },
     {
       "num": 4,
@@ -3973,7 +3974,7 @@
       "mcap_cr": 80443.2,
       "mcap_usd_mn": 8714.5,
       "detail_url": "/z47-forty-seven/naukri",
-      "index_weight_pct": 5.473553
+      "index_weight_pct": 7.712157
     },
     {
       "num": 5,
@@ -3996,7 +3997,7 @@
       "mcap_cr": 126794.0,
       "mcap_usd_mn": 13735.7,
       "detail_url": "/z47-forty-seven/lenskart",
-      "index_weight_pct": 5.890102
+      "index_weight_pct": 3.476941
     },
     {
       "num": 6,
@@ -4019,7 +4020,7 @@
       "mcap_cr": 107938.7,
       "mcap_usd_mn": 11693.1,
       "detail_url": "/z47-forty-seven/paytm",
-      "index_weight_pct": 8.947177
+      "index_weight_pct": 10.0
     },
     {
       "num": 7,
@@ -4042,7 +4043,7 @@
       "mcap_cr": 40746.0,
       "mcap_usd_mn": 4414.0,
       "detail_url": "/z47-forty-seven/zetwerk",
-      "index_weight_pct": 0.453968
+      "index_weight_pct": 0.51779
     },
     {
       "num": 8,
@@ -4065,7 +4066,7 @@
       "mcap_cr": 110354.8,
       "mcap_usd_mn": 11954.8,
       "detail_url": "/z47-forty-seven/nykaa",
-      "index_weight_pct": 8.356415
+      "index_weight_pct": 8.574381
     },
     {
       "num": 9,
@@ -4088,7 +4089,7 @@
       "mcap_cr": 57569.3,
       "mcap_usd_mn": 6236.5,
       "detail_url": "/z47-forty-seven/policybzr",
-      "index_weight_pct": 6.061242
+      "index_weight_pct": 6.895971
     },
     {
       "num": 10,
@@ -4111,7 +4112,7 @@
       "mcap_cr": 124776.4,
       "mcap_usd_mn": 13517.1,
       "detail_url": "/z47-forty-seven/meesho",
-      "index_weight_pct": 6.155404
+      "index_weight_pct": 1.266059
     },
     {
       "num": 11,
@@ -4134,7 +4135,7 @@
       "mcap_cr": 49016.6,
       "mcap_usd_mn": 5310.0,
       "detail_url": "/z47-forty-seven/mmyt",
-      "index_weight_pct": 2.060244
+      "index_weight_pct": 2.058177
     },
     {
       "num": 12,
@@ -4157,7 +4158,7 @@
       "mcap_cr": 36824.3,
       "mcap_usd_mn": 3989.2,
       "detail_url": "/z47-forty-seven/angelone",
-      "index_weight_pct": 2.811182
+      "index_weight_pct": 3.21681
     },
     {
       "num": 13,
@@ -4180,7 +4181,7 @@
       "mcap_cr": 41988.2,
       "mcap_usd_mn": 4548.6,
       "detail_url": "/z47-forty-seven/pwl",
-      "index_weight_pct": 1.210222
+      "index_weight_pct": 1.104138
     },
     {
       "num": 14,
@@ -4203,7 +4204,7 @@
       "mcap_cr": 35483.4,
       "mcap_usd_mn": 3843.9,
       "detail_url": "/z47-forty-seven/delhivery",
-      "index_weight_pct": 4.11852
+      "index_weight_pct": 4.305961
     },
     {
       "num": 15,
@@ -4226,7 +4227,7 @@
       "mcap_cr": 23171.0,
       "mcap_usd_mn": 2510.1,
       "detail_url": "/z47-forty-seven/godigit",
-      "index_weight_pct": 0.883954
+      "index_weight_pct": 0.981252
     },
     {
       "num": 16,
@@ -4249,7 +4250,7 @@
       "mcap_cr": 87426.4,
       "mcap_usd_mn": 9471.0,
       "detail_url": "/z47-forty-seven/atherenerg",
-      "index_weight_pct": 4.752448
+      "index_weight_pct": 7.106642
     },
     {
       "num": 17,
@@ -4272,7 +4273,7 @@
       "mcap_cr": 18918.0,
       "mcap_usd_mn": 2049.4,
       "detail_url": "/z47-forty-seven/pinelabs",
-      "index_weight_pct": 1.327748
+      "index_weight_pct": 0.47433
     },
     {
       "num": 18,
@@ -4295,7 +4296,7 @@
       "mcap_cr": 26400.7,
       "mcap_usd_mn": 2860.0,
       "detail_url": "/z47-forty-seven/frsh",
-      "index_weight_pct": 3.122505
+      "index_weight_pct": 3.410053
     },
     {
       "num": 19,
@@ -4318,7 +4319,7 @@
       "mcap_cr": 35177.0,
       "mcap_usd_mn": 3810.7,
       "detail_url": "/z47-forty-seven/urbanco",
-      "index_weight_pct": 1.063122
+      "index_weight_pct": 1.25154
     },
     {
       "num": 20,
@@ -4341,7 +4342,7 @@
       "mcap_cr": 16367.3,
       "mcap_usd_mn": 1773.1,
       "detail_url": "/z47-forty-seven/tbotek",
-      "index_weight_pct": 0.716592
+      "index_weight_pct": 0.837306
     },
     {
       "num": 21,
@@ -4364,30 +4365,30 @@
       "mcap_cr": 8367.7,
       "mcap_usd_mn": 906.5,
       "detail_url": "/z47-forty-seven/firstcry",
-      "index_weight_pct": 0.537087
+      "index_weight_pct": 0.577261
     },
     {
       "num": 22,
-      "name": "Aptus Value Housing",
-      "ticker": "APTUS",
-      "slug": "aptus",
+      "name": "InCred Holdings",
+      "ticker": "INCRDFIN",
+      "slug": "incrdfin",
       "exchange": "NSE",
       "sector": "Fintech / Financial Services",
-      "float_pct": 70.54,
-      "price": 164.2,
+      "float_pct": 54.11,
+      "price": 147.19,
       "ccy": "INR",
-      "daily_pct": -0.44,
-      "ret_1m": -13.14,
-      "ret_3m": -30.8,
-      "ret_6m": -39.32,
-      "ret_1y": -41.95,
-      "ret_ytd": -41.78,
-      "since_pct": -50.26,
-      "mcap_mn": 82199.5,
-      "mcap_cr": 8220.0,
-      "mcap_usd_mn": 890.5,
-      "detail_url": "/z47-forty-seven/aptus",
-      "index_weight_pct": 0.824749
+      "daily_pct": 1.15,
+      "ret_1m": null,
+      "ret_3m": null,
+      "ret_6m": null,
+      "ret_1y": null,
+      "ret_ytd": null,
+      "since_pct": 4.32,
+      "mcap_mn": 107273.4,
+      "mcap_cr": 10727.3,
+      "mcap_usd_mn": 1162.1,
+      "detail_url": "/z47-forty-seven/incrdfin",
+      "index_weight_pct": 0.94695
     },
     {
       "num": 23,
@@ -4410,7 +4411,7 @@
       "mcap_cr": 14986.0,
       "mcap_usd_mn": 1623.4,
       "detail_url": "/z47-forty-seven/olaelec",
-      "index_weight_pct": 0.84346
+      "index_weight_pct": 1.110359
     },
     {
       "num": 24,
@@ -4433,7 +4434,7 @@
       "mcap_cr": 9102.3,
       "mcap_usd_mn": 986.1,
       "detail_url": "/z47-forty-seven/indiamart",
-      "index_weight_pct": 0.562534
+      "index_weight_pct": 0.753857
     },
     {
       "num": 25,
@@ -4456,7 +4457,7 @@
       "mcap_cr": 10173.0,
       "mcap_usd_mn": 1102.0,
       "detail_url": "/z47-forty-seven/fivestar",
-      "index_weight_pct": 1.014785
+      "index_weight_pct": 1.087977
     },
     {
       "num": 26,
@@ -4479,7 +4480,7 @@
       "mcap_cr": 12654.5,
       "mcap_usd_mn": 1370.9,
       "detail_url": "/z47-forty-seven/cartrade",
-      "index_weight_pct": 1.565907
+      "index_weight_pct": 1.815764
     },
     {
       "num": 27,
@@ -4502,7 +4503,7 @@
       "mcap_cr": 20797.0,
       "mcap_usd_mn": 2253.0,
       "detail_url": "/z47-forty-seven/affle",
-      "index_weight_pct": 1.267119
+      "index_weight_pct": 1.482225
     },
     {
       "num": 28,
@@ -4525,7 +4526,7 @@
       "mcap_cr": 9971.7,
       "mcap_usd_mn": 1080.2,
       "detail_url": "/z47-forty-seven/blackbuck",
-      "index_weight_pct": 0.819356
+      "index_weight_pct": 0.932412
     },
     {
       "num": 29,
@@ -4548,30 +4549,30 @@
       "mcap_cr": 15104.7,
       "mcap_usd_mn": 1636.3,
       "detail_url": "/z47-forty-seven/nazara",
-      "index_weight_pct": 1.226616
+      "index_weight_pct": 1.506995
     },
     {
       "num": 30,
-      "name": "MedPlus Health",
-      "ticker": "MEDPLUS",
-      "slug": "medplus",
+      "name": "Atomberg Technologies",
+      "ticker": "ATOMBERG",
+      "slug": "atomberg",
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
-      "float_pct": 59.66,
-      "price": 632.55,
+      "float_pct": 19.08,
+      "price": 178.07,
       "ccy": "INR",
-      "daily_pct": 2.5,
-      "ret_1m": 5.35,
-      "ret_3m": -4.26,
-      "ret_6m": -24.09,
-      "ret_1y": -22.22,
-      "ret_ytd": -21.97,
-      "since_pct": -14.59,
-      "mcap_mn": 76018.8,
-      "mcap_cr": 7601.9,
-      "mcap_usd_mn": 823.5,
-      "detail_url": "/z47-forty-seven/medplus",
-      "index_weight_pct": 0.628374
+      "daily_pct": null,
+      "ret_1m": null,
+      "ret_3m": null,
+      "ret_6m": null,
+      "ret_1y": null,
+      "ret_ytd": null,
+      "since_pct": 0.0,
+      "mcap_mn": 97711.2,
+      "mcap_cr": 9771.1,
+      "mcap_usd_mn": 1058.5,
+      "detail_url": "/z47-forty-seven/atomberg",
+      "index_weight_pct": 0.30413
     },
     {
       "num": 31,
@@ -4594,7 +4595,7 @@
       "mcap_cr": 7072.2,
       "mcap_usd_mn": 766.1,
       "detail_url": "/z47-forty-seven/ixigo",
-      "index_weight_pct": 0.458888
+      "index_weight_pct": 0.563228
     },
     {
       "num": 32,
@@ -4617,7 +4618,7 @@
       "mcap_cr": 18667.8,
       "mcap_usd_mn": 2022.3,
       "detail_url": "/z47-forty-seven/honasa",
-      "index_weight_pct": 1.205636
+      "index_weight_pct": 1.268656
     },
     {
       "num": 33,
@@ -4640,7 +4641,7 @@
       "mcap_cr": 11963.9,
       "mcap_usd_mn": 1296.1,
       "detail_url": "/z47-forty-seven/amagi",
-      "index_weight_pct": 0.347875
+      "index_weight_pct": 0.409652
     },
     {
       "num": 34,
@@ -4663,7 +4664,7 @@
       "mcap_cr": 8618.5,
       "mcap_usd_mn": 933.6,
       "detail_url": "/z47-forty-seven/moneyview",
-      "index_weight_pct": 0.099647
+      "index_weight_pct": 0.11388
     },
     {
       "num": 35,
@@ -4686,7 +4687,7 @@
       "mcap_cr": 6634.1,
       "mcap_usd_mn": 718.7,
       "detail_url": "/z47-forty-seven/rategain",
-      "index_weight_pct": 0.476315
+      "index_weight_pct": 0.55637
     },
     {
       "num": 36,
@@ -4709,7 +4710,7 @@
       "mcap_cr": 4208.5,
       "mcap_usd_mn": 455.9,
       "detail_url": "/z47-forty-seven/mapmyindia",
-      "index_weight_pct": 0.186106
+      "index_weight_pct": 0.21667
     },
     {
       "num": 37,
@@ -4732,7 +4733,7 @@
       "mcap_cr": 11452.5,
       "mcap_usd_mn": 1240.7,
       "detail_url": "/z47-forty-seven/bluestone",
-      "index_weight_pct": 0.901156
+      "index_weight_pct": 0.675177
     },
     {
       "num": 38,
@@ -4755,53 +4756,53 @@
       "mcap_cr": 19656.3,
       "mcap_usd_mn": 2129.4,
       "detail_url": "/z47-forty-seven/shadowfax",
-      "index_weight_pct": 0.333962
+      "index_weight_pct": 0.668879
     },
     {
       "num": 39,
-      "name": "Wakefit",
-      "ticker": "WAKEFIT",
-      "slug": "wakefit",
+      "name": "PRISM (OYO)",
+      "ticker": "PRISMOYO",
+      "slug": "prismoyo",
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
-      "float_pct": 20.01,
-      "price": 153.78,
+      "float_pct": 14.59,
+      "price": 14.68,
       "ccy": "INR",
-      "daily_pct": -1.61,
-      "ret_1m": 14.81,
-      "ret_3m": 4.85,
-      "ret_6m": 23.57,
-      "ret_1y": -20.29,
-      "ret_ytd": -17.34,
-      "since_pct": -20.03,
-      "mcap_mn": 51141.7,
-      "mcap_cr": 5114.2,
-      "mcap_usd_mn": 554.0,
-      "detail_url": "/z47-forty-seven/wakefit",
-      "index_weight_pct": 0.246617
+      "daily_pct": null,
+      "ret_1m": null,
+      "ret_3m": null,
+      "ret_6m": null,
+      "ret_1y": null,
+      "ret_ytd": null,
+      "since_pct": 0.0,
+      "mcap_mn": 259238.0,
+      "mcap_cr": 25923.8,
+      "mcap_usd_mn": 2808.3,
+      "detail_url": "/z47-forty-seven/prismoyo",
+      "index_weight_pct": 0.617119
     },
     {
       "num": 40,
-      "name": "Aye Finance",
-      "ticker": "AYE",
-      "slug": "aye",
+      "name": "Fibe (Social Worth Technologies)",
+      "ticker": "FIBE",
+      "slug": "fibe",
       "exchange": "NSE",
       "sector": "Fintech / Financial Services",
-      "float_pct": 30.02,
-      "price": 120.36,
+      "float_pct": 20.86,
+      "price": 191.24,
       "ccy": "INR",
-      "daily_pct": -1.85,
-      "ret_1m": -23.16,
-      "ret_3m": -35.67,
-      "ret_6m": -28.15,
+      "daily_pct": -1.03,
+      "ret_1m": null,
+      "ret_3m": null,
+      "ret_6m": null,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": -6.63,
-      "mcap_mn": 29833.5,
-      "mcap_cr": 2983.3,
-      "mcap_usd_mn": 323.2,
-      "detail_url": "/z47-forty-seven/aye",
-      "index_weight_pct": 0.126109
+      "since_pct": -1.03,
+      "mcap_mn": 72658.7,
+      "mcap_cr": 7265.9,
+      "mcap_usd_mn": 787.1,
+      "detail_url": "/z47-forty-seven/fibe",
+      "index_weight_pct": 0.247276
     },
     {
       "num": 41,
@@ -4824,7 +4825,7 @@
       "mcap_cr": 9258.7,
       "mcap_usd_mn": 1003.0,
       "detail_url": "/z47-forty-seven/e2e",
-      "index_weight_pct": 0.048899
+      "index_weight_pct": 0.633295
     },
     {
       "num": 42,
@@ -4847,7 +4848,7 @@
       "mcap_cr": 3776.1,
       "mcap_usd_mn": 409.1,
       "detail_url": "/z47-forty-seven/capillary",
-      "index_weight_pct": 0.1572
+      "index_weight_pct": 0.115622
     },
     {
       "num": 43,
@@ -4870,7 +4871,7 @@
       "mcap_cr": 6404.8,
       "mcap_usd_mn": 693.8,
       "detail_url": "/z47-forty-seven/rentomojo",
-      "index_weight_pct": 0.102151
+      "index_weight_pct": 0.11681
     },
     {
       "num": 44,
@@ -4893,7 +4894,7 @@
       "mcap_cr": 6492.8,
       "mcap_usd_mn": 703.4,
       "detail_url": "/z47-forty-seven/kissht",
-      "index_weight_pct": 0.215583
+      "index_weight_pct": 0.299851
     },
     {
       "num": 45,
@@ -4916,7 +4917,7 @@
       "mcap_cr": 14989.6,
       "mcap_usd_mn": 1623.8,
       "detail_url": "/z47-forty-seven/fractal",
-      "index_weight_pct": 0.427107
+      "index_weight_pct": 0.495162
     },
     {
       "num": 46,
@@ -4939,7 +4940,7 @@
       "mcap_cr": 8365.6,
       "mcap_usd_mn": 906.3,
       "detail_url": "/z47-forty-seven/shiprocket",
-      "index_weight_pct": 1.134783
+      "index_weight_pct": 1.29344
     },
     {
       "num": 47,
@@ -4962,7 +4963,7 @@
       "mcap_cr": 23941.9,
       "mcap_usd_mn": 2593.6,
       "detail_url": "/z47-forty-seven/milkymist",
-      "index_weight_pct": 0.700207
+      "index_weight_pct": 0.80026
     }
   ],
   "movers": {
@@ -5015,15 +5016,6 @@
     ],
     "losers": [
       {
-        "name": "Aye Finance",
-        "ticker": "AYE",
-        "sector": "Fintech / Financial Services",
-        "slug": "aye",
-        "detail_url": "/z47-forty-seven/aye",
-        "ret": -23.16,
-        "ret_1m": -23.16
-      },
-      {
         "name": "Five-Star Business Finance",
         "ticker": "FIVESTAR",
         "sector": "Fintech / Financial Services",
@@ -5058,6 +5050,15 @@
         "detail_url": "/z47-forty-seven/e2e",
         "ret": -14.55,
         "ret_1m": -14.55
+      },
+      {
+        "name": "Moneyview",
+        "ticker": "MONEYVIEW",
+        "sector": "Fintech / Financial Services",
+        "slug": "moneyview",
+        "detail_url": "/z47-forty-seven/moneyview",
+        "ret": -14.28,
+        "ret_1m": -14.28
       }
     ]
   },
@@ -5112,15 +5113,6 @@
       ],
       "losers": [
         {
-          "name": "Aye Finance",
-          "ticker": "AYE",
-          "sector": "Fintech / Financial Services",
-          "slug": "aye",
-          "detail_url": "/z47-forty-seven/aye",
-          "ret": -23.16,
-          "ret_1m": -23.16
-        },
-        {
           "name": "Five-Star Business Finance",
           "ticker": "FIVESTAR",
           "sector": "Fintech / Financial Services",
@@ -5155,6 +5147,15 @@
           "detail_url": "/z47-forty-seven/e2e",
           "ret": -14.55,
           "ret_1m": -14.55
+        },
+        {
+          "name": "Moneyview",
+          "ticker": "MONEYVIEW",
+          "sector": "Fintech / Financial Services",
+          "slug": "moneyview",
+          "detail_url": "/z47-forty-seven/moneyview",
+          "ret": -14.28,
+          "ret_1m": -14.28
         }
       ]
     },
@@ -5208,15 +5209,6 @@
       ],
       "losers": [
         {
-          "name": "Aye Finance",
-          "ticker": "AYE",
-          "sector": "Fintech / Financial Services",
-          "slug": "aye",
-          "detail_url": "/z47-forty-seven/aye",
-          "ret": -35.67,
-          "ret_1m": -35.67
-        },
-        {
           "name": "Five-Star Business Finance",
           "ticker": "FIVESTAR",
           "sector": "Fintech / Financial Services",
@@ -5244,13 +5236,22 @@
           "ret_1m": -31.07
         },
         {
-          "name": "Aptus Value Housing",
-          "ticker": "APTUS",
-          "sector": "Fintech / Financial Services",
-          "slug": "aptus",
-          "detail_url": "/z47-forty-seven/aptus",
-          "ret": -30.8,
-          "ret_1m": -30.8
+          "name": "E2E Networks",
+          "ticker": "E2E",
+          "sector": "SaaS / AI",
+          "slug": "e2e",
+          "detail_url": "/z47-forty-seven/e2e",
+          "ret": -24.12,
+          "ret_1m": -24.12
+        },
+        {
+          "name": "Swiggy",
+          "ticker": "SWIGGY",
+          "sector": "Consumer / Consumer Tech",
+          "slug": "swiggy",
+          "detail_url": "/z47-forty-seven/swiggy",
+          "ret": -21.89,
+          "ret_1m": -21.89
         }
       ]
     },
@@ -5304,15 +5305,6 @@
       ],
       "losers": [
         {
-          "name": "Aptus Value Housing",
-          "ticker": "APTUS",
-          "sector": "Fintech / Financial Services",
-          "slug": "aptus",
-          "detail_url": "/z47-forty-seven/aptus",
-          "ret": -39.32,
-          "ret_1m": -39.32
-        },
-        {
           "name": "RateGain",
           "ticker": "RATEGAIN",
           "sector": "SaaS / AI",
@@ -5340,13 +5332,22 @@
           "ret_1m": -29.49
         },
         {
-          "name": "Aye Finance",
-          "ticker": "AYE",
-          "sector": "Fintech / Financial Services",
-          "slug": "aye",
-          "detail_url": "/z47-forty-seven/aye",
-          "ret": -28.15,
-          "ret_1m": -28.15
+          "name": "FirstCry",
+          "ticker": "FIRSTCRY",
+          "sector": "Consumer / Consumer Tech",
+          "slug": "firstcry",
+          "detail_url": "/z47-forty-seven/firstcry",
+          "ret": -27.5,
+          "ret_1m": -27.5
+        },
+        {
+          "name": "IndiaMart",
+          "ticker": "INDIAMART",
+          "sector": "B2B",
+          "slug": "indiamart",
+          "detail_url": "/z47-forty-seven/indiamart",
+          "ret": -26.17,
+          "ret_1m": -26.17
         }
       ]
     },
@@ -5427,15 +5428,6 @@
           "ret_1m": -44.1
         },
         {
-          "name": "Aptus Value Housing",
-          "ticker": "APTUS",
-          "sector": "Fintech / Financial Services",
-          "slug": "aptus",
-          "detail_url": "/z47-forty-seven/aptus",
-          "ret": -41.78,
-          "ret_1m": -41.78
-        },
-        {
           "name": "Five-Star Business Finance",
           "ticker": "FIVESTAR",
           "sector": "Fintech / Financial Services",
@@ -5443,6 +5435,15 @@
           "detail_url": "/z47-forty-seven/fivestar",
           "ret": -35.49,
           "ret_1m": -35.49
+        },
+        {
+          "name": "Ixigo",
+          "ticker": "IXIGO",
+          "sector": "Consumer / Consumer Tech",
+          "slug": "ixigo",
+          "detail_url": "/z47-forty-seven/ixigo",
+          "ret": -33.43,
+          "ret_1m": -33.43
         }
       ]
     },
@@ -5523,15 +5524,6 @@
           "ret_1m": -46.11
         },
         {
-          "name": "Aptus Value Housing",
-          "ticker": "APTUS",
-          "sector": "Fintech / Financial Services",
-          "slug": "aptus",
-          "detail_url": "/z47-forty-seven/aptus",
-          "ret": -41.95,
-          "ret_1m": -41.95
-        },
-        {
           "name": "Five-Star Business Finance",
           "ticker": "FIVESTAR",
           "sector": "Fintech / Financial Services",
@@ -5539,6 +5531,15 @@
           "detail_url": "/z47-forty-seven/fivestar",
           "ret": -41.58,
           "ret_1m": -41.58
+        },
+        {
+          "name": "Ixigo",
+          "ticker": "IXIGO",
+          "sector": "Consumer / Consumer Tech",
+          "slug": "ixigo",
+          "detail_url": "/z47-forty-seven/ixigo",
+          "ret": -36.59,
+          "ret_1m": -36.59
         }
       ]
     }
@@ -5547,46 +5548,46 @@
     {
       "name": "Consumer / Consumer Tech",
       "count": 21,
-      "weight_pct": 64.9,
-      "avg_ret_1m": 5.87,
+      "weight_pct": 65.1,
+      "avg_ret_1m": 5.43,
       "top_mover": {
         "name": "Urban Company",
         "ret_1m": 19.41
       },
-      "index_weight_pct": 57.818854
+      "index_weight_pct": 56.661051
     },
     {
       "name": "Fintech / Financial Services",
       "count": 11,
       "weight_pct": 22.7,
-      "avg_ret_1m": -3.46,
+      "avg_ret_1m": -0.2,
       "top_mover": {
         "name": "PolicyBazaar",
         "ret_1m": 19.4
       },
-      "index_weight_pct": 28.008308
+      "index_weight_pct": 26.710256
     },
     {
       "name": "SaaS / AI",
       "count": 8,
-      "weight_pct": 5.1,
+      "weight_pct": 5.0,
       "avg_ret_1m": -8.25,
       "top_mover": {
         "name": "Fractal Analytics",
         "ret_1m": 8.26
       },
-      "index_weight_pct": 6.033126
+      "index_weight_pct": 7.319049
     },
     {
       "name": "B2B",
       "count": 7,
-      "weight_pct": 7.3,
+      "weight_pct": 7.2,
       "avg_ret_1m": 7.63,
       "top_mover": {
         "name": "Zetwerk",
         "ret_1m": 44.5
       },
-      "index_weight_pct": 8.139715
+      "index_weight_pct": 9.309645
     }
   ],
   "events": [
@@ -5595,7 +5596,7 @@
       "event_type": "swap",
       "removed": null,
       "added": "AWFIS",
-      "reason": "Awfis listing \u2014 WeWork India retroactively removed from index entirely (Option B clean erasure). Index ran on 46 constituents from 1 Jan 2024 to 29 May 2024, Awfis enters as the 47th member on its listing date.",
+      "reason": "Awfis listing — WeWork India retroactively removed from index entirely (Option B clean erasure). Index ran on 46 constituents from 1 Jan 2024 to 29 May 2024, Awfis enters as the 47th member on its listing date.",
       "divisor_before": 1.0,
       "divisor_after": 0.986423
     },
@@ -5693,6 +5694,25 @@
       "anchor_date": "2026-10-23",
       "anchor_z47_float": 125.211927,
       "anchor_z47_mcap": 131.283463
+    },
+    {
+      "effective_date": "2026-12-21",
+      "event_type": "batch_swap",
+      "removed": [
+        "AYE",
+        "APTUS",
+        "WAKEFIT",
+        "MEDPLUS"
+      ],
+      "added": [
+        "FIBE",
+        "INCRDFIN",
+        "PRISMOYO",
+        "ATOMBERG"
+      ],
+      "reason": "December 2026 constituent rebalance. OUT: Aye Finance, Aptus Value Housing, Wakefit, MedPlus Health. IN: Fibe (Fintech / Financial Services), InCred Holdings (Fintech / Financial Services), PRISM (OYO) (Consumer / Consumer Tech), Atomberg Technologies (Consumer / Consumer Tech). Capped reset at the 2026-12-18 close; prior history preserved.",
+      "divisor_before": null,
+      "divisor_after": null
     }
   ]
 }
