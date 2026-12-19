@@ -5693,6 +5693,25 @@
       "anchor_date": "2026-10-23",
       "anchor_z47_float": 125.211927,
       "anchor_z47_mcap": 131.283463
+    },
+    {
+      "effective_date": "2026-12-21",
+      "event_type": "batch_swap",
+      "removed": [
+        "AYE",
+        "APTUS",
+        "WAKEFIT",
+        "MEDPLUS"
+      ],
+      "added": [
+        "FIBE",
+        "INCRDFIN",
+        "PRISMOYO",
+        "ATOMBERG"
+      ],
+      "reason": "December 2026 constituent rebalance. OUT: Aye Finance, Aptus Value Housing, Wakefit, MedPlus Health. IN: Fibe (Fintech / Financial Services), InCred Holdings (Fintech / Financial Services), PRISM (OYO) (Consumer / Consumer Tech), Atomberg Technologies (Consumer / Consumer Tech). Capped reset at the 2026-12-18 close; prior history preserved.",
+      "divisor_before": null,
+      "divisor_after": null
     }
   ]
 }
