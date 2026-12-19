@@ -87,6 +87,10 @@ COMPANIES = [
     {"name": "Fractal Analytics", "ticker": "FRACTAL", "exchange": "NSE"},
     {"name": "Shiprocket", "ticker": "SHIPROCKET", "exchange": "NSE"},
     {"name": "Milky Mist", "ticker": "MILKYMIST", "exchange": "NSE"},
+    {"name": "InCred Holdings", "ticker": "INCRDFIN", "exchange": "NSE"},
+    {"name": "Atomberg Technologies", "ticker": "ATOMBERG", "exchange": "NSE"},
+    {"name": "PRISM (OYO)", "ticker": "PRISMOYO", "exchange": "NSE"},
+    {"name": "Fibe (Social Worth Technologies)", "ticker": "FIBE", "exchange": "NSE"},
 ]
 
 CTX = ssl._create_unverified_context()

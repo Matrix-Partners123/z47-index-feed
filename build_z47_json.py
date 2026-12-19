@@ -124,7 +124,7 @@ MONTHLY_JSON = os.path.join(DATA_DIR, "monthly-takeaways.json")
 CLOSES_JSON = os.path.join(ROOT, "data", "closes.json")
 CONSTITUENT_CLOSES_JSON = os.path.join(ROOT, "data", "constituent-closes.json")
 
-# ── Constituents (26 Oct 2026 rebalance: Zetwerk replaces Turtlemint) ────────
+# ── Constituents (21 Dec 2026 rebalance: InCred, Atomberg, PRISM, Fibe replace Aptus, MedPlus, Wakefit, Aye) ────────
 # Counts: Consumer 21 | Fintech 11 | SaaS/AI 8 | B2B 7 = 47
 # A constituent change also needs its event in constituent_events.json: the
 # builder resets the cap at the first session on/after its effective_date.
@@ -150,7 +150,7 @@ COMPANIES = [
     {"num":19, "name":"Urban Company",                "ticker":"URBANCO",    "exchange":"NSE",    "sector":"Consumer / Consumer Tech",    "float_pct":21.81},
     {"num":20, "name":"TBO Tek",                      "ticker":"TBOTEK",     "exchange":"NSE",    "sector":"B2B",                         "float_pct":31.36},
     {"num":21, "name":"FirstCry",                     "ticker":"FIRSTCRY",   "exchange":"NSE",    "sector":"Consumer / Consumer Tech",    "float_pct":42.29},
-    {"num":22, "name":"Aptus Value Housing",          "ticker":"APTUS",      "exchange":"NSE",    "sector":"Fintech / Financial Services","float_pct":70.54},
+    {"num":22, "name":"InCred Holdings",              "ticker":"INCRDFIN",   "exchange":"NSE",    "sector":"Fintech / Financial Services","float_pct":54.11},
     {"num":23, "name":"Ola Electric",                 "ticker":"OLAELEC",    "exchange":"NSE",    "sector":"Consumer / Consumer Tech",    "float_pct":45.42},
     {"num":24, "name":"IndiaMart",                    "ticker":"INDIAMART",  "exchange":"NSE",    "sector":"B2B",                         "float_pct":50.77},
     {"num":25, "name":"Five-Star Business Finance",   "ticker":"FIVESTAR",   "exchange":"NSE",    "sector":"Fintech / Financial Services","float_pct":65.56},
@@ -158,7 +158,7 @@ COMPANIES = [
     {"num":27, "name":"Affle (Affle 3i)",             "ticker":"AFFLE",      "exchange":"NSE",    "sector":"SaaS / AI",                   "float_pct":43.69},
     {"num":28, "name":"BlackBuck",                    "ticker":"BLACKBUCK",  "exchange":"NSE",    "sector":"B2B",                         "float_pct":57.32},
     {"num":29, "name":"Nazara Technologies",          "ticker":"NAZARA",     "exchange":"NSE",    "sector":"Consumer / Consumer Tech",    "float_pct":61.16},
-    {"num":30, "name":"MedPlus Health",               "ticker":"MEDPLUS",    "exchange":"NSE",    "sector":"Consumer / Consumer Tech",    "float_pct":59.66},
+    {"num":30, "name":"Atomberg Technologies",        "ticker":"ATOMBERG",   "exchange":"NSE",    "sector":"Consumer / Consumer Tech",    "float_pct":19.08},
     {"num":31, "name":"Ixigo",                        "ticker":"IXIGO",      "exchange":"NSE",    "sector":"Consumer / Consumer Tech",    "float_pct":48.82},
     {"num":32, "name":"Honasa (Mamaearth)",           "ticker":"HONASA",     "exchange":"NSE",    "sector":"Consumer / Consumer Tech",    "float_pct":41.66},
     {"num":33, "name":"Amagi Media Labs",             "ticker":"AMAGI",      "exchange":"NSE",    "sector":"SaaS / AI",                   "float_pct":20.99},
@@ -167,8 +167,8 @@ COMPANIES = [
     {"num":36, "name":"MapmyIndia",                   "ticker":"MAPMYINDIA", "exchange":"NSE",    "sector":"SaaS / AI",                   "float_pct":31.56},
     {"num":37, "name":"BlueStone",                    "ticker":"BLUESTONE",  "exchange":"NSE",    "sector":"Consumer / Consumer Tech",    "float_pct":36.14},
     {"num":38, "name":"Shadowfax",                    "ticker":"SHADOWFAX",  "exchange":"NSE",    "sector":"B2B",                         "float_pct":20.86},
-    {"num":39, "name":"Wakefit",                      "ticker":"WAKEFIT",    "exchange":"NSE",    "sector":"Consumer / Consumer Tech",    "float_pct":20.01},
-    {"num":40, "name":"Aye Finance",                  "ticker":"AYE",        "exchange":"NSE",    "sector":"Fintech / Financial Services","float_pct":30.02},
+    {"num":39, "name":"PRISM (OYO)",                  "ticker":"PRISMOYO",   "exchange":"NSE",    "sector":"Consumer / Consumer Tech",    "float_pct":14.59},
+    {"num":40, "name":"Fibe (Social Worth Technologies)", "ticker":"FIBE",       "exchange":"NSE",    "sector":"Fintech / Financial Services","float_pct":20.86},
     {"num":41, "name":"E2E Networks",                 "ticker":"E2E",        "exchange":"NSE",    "sector":"SaaS / AI",                   "float_pct":41.93},
     {"num":42, "name":"Capillary Technologies",       "ticker":"CAPILLARY",  "exchange":"NSE",    "sector":"SaaS / AI",                   "float_pct":18.77},
     {"num":43, "name":"Rentomojo", "ticker":"RENTOMOJO", "exchange":"NSE", "sector":"Consumer / Consumer Tech", "float_pct":11.18},
@@ -193,16 +193,16 @@ SHARE_DATA = {
     "GODIGIT.NS":{"fs":247723602,"ts":954673000},    "ATHERENERG.NS":{"fs":151339648,"ts":303794000},
     "PINELABS.NS":{"fs":569509650,"ts":3704099840},  "FRSH":{"fs":217622798,"ts":274859000},
     "URBANCO.NS":{"fs":361132700,"ts":1656122368},   "TBOTEK.NS":{"fs":33312523,"ts":106214000},
-    "FIRSTCRY.NS":{"fs":234492112,"ts":554638000},   "APTUS.NS":{"fs":351906002,"ts":499079000},
+    "FIRSTCRY.NS":{"fs":234492112,"ts":554638000},   "INCRDFIN.NS":{"fs":394382551,"ts":728808943},
     "OLAELEC.NS":{"fs":1971110364,"ts":4337649152},  "INDIAMART.NS":{"fs":26035016,"ts":51283000},
     "FIVESTAR.NS":{"fs":206257956,"ts":314279000},   "CARTRADE.NS":{"fs":42191046,"ts":47944000},
     "AFFLE.NS":{"fs":61440869,"ts":140640627},       "BLACKBUCK.NS":{"fs":107199016,"ts":186936000},
-    "NAZARA.NS":{"fs":232422504,"ts":380021000},     "MEDPLUS.NS":{"fs":69598668,"ts":116684000},
+    "NAZARA.NS":{"fs":232422504,"ts":380021000},     "ATOMBERG.NS":{"fs":104697909,"ts":548723634},
     "IXIGO.NS":{"fs":200525531,"ts":410784000},      "HONASA.NS":{"fs":147594519,"ts":354383000},
     "AMAGI.NS":{"fs":45411824,"ts":216338944},       "MONEYVIEW.NS":{"fs":142535580,"ts":1760231268},
     "RATEGAIN.NS":{"fs":59586146,"ts":115918000},    "MAPMYINDIA.NS":{"fs":16997521,"ts":53879000},
     "BLUESTONE.NS":{"fs":84389676,"ts":233579000},   "SHADOWFAX.NS":{"fs":70147756,"ts":336397000},
-    "WAKEFIT.NS":{"fs":112357162,"ts":561574000},    "AYE.NS":{"fs":73407776,"ts":244498877},
+    "PRISMOYO.NS":{"fs":2576987179,"ts":17659262242},    "FIBE.NS":{"fs":79263290,"ts":379934798},
     "E2E.NS":{"fs":7615660,"ts":18164000},           "CAPILLARY.NS":{"fs":23272278,"ts":123972000},
     "RENTOMOJO.NS":{"fs":11635261,"ts":104115791},   "KISSHT.NS":{"fs":47691894,"ts":168483022},
     "FRACTAL.NS":{"fs":34815148,"ts":171965112},     "SHIPROCKET.NS":{"fs":690741270,"ts":728783784},
