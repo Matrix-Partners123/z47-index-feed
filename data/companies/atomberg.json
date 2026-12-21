@@ -4,29 +4,31 @@
   "name": "Atomberg Technologies",
   "exchange": "NSE",
   "screener_url": "https://www.screener.in/company/ATOMBERG/",
-  "mcap_cr": 9413.0,
-  "price": 172.0,
+  "mcap_cr": 9400.0,
+  "price": 171.0,
   "high": 189.0,
   "low": 165.0,
   "pe": null,
-  "roce": -17.6,
-  "roe": -70.8,
+  "roce": -6.37,
+  "roe": -38.3,
   "bse_code": "545070",
   "bse_url": "https://www.bseindia.com/stock-share-price/atomberg-technologies-ltd/ATOMBERG/545070/",
   "nse_symbol": "ATOMBERG",
   "nse_url": "https://www.nseindia.com/get-quotes/equity?symbol=ATOMBERG",
   "screener_id": "1286335",
   "ratios_ok": 5,
-  "daily_pct": -3.6,
-  "screener_consolidated": true,
-  "financial_basis": "consolidated",
-  "financial_source_url": "https://www.screener.in/company/ATOMBERG/consolidated/",
-  "ratios_source_url": "https://www.screener.in/company/ATOMBERG/consolidated/",
+  "daily_pct": -3.8,
+  "screener_consolidated": false,
+  "financial_basis": "standalone",
+  "financial_source_url": "https://www.screener.in/company/ATOMBERG/",
+  "ratios_source_url": "https://www.screener.in/company/ATOMBERG/",
   "pl": {
     "unit": "Rs. Crores",
-    "consolidated": true,
+    "consolidated": false,
     "periods": [
+      "Mar 2022",
       "Mar 2023",
+      "Mar 2024",
       "Mar 2025",
       "Mar 2026"
     ],
@@ -35,9 +37,11 @@
         "key": "sales",
         "label": "Sales",
         "values": [
+          "346",
           "645",
-          "960",
-          "1,294"
+          "797",
+          "956",
+          "1,282"
         ]
       },
       {
@@ -45,77 +49,95 @@
         "label": "Sales growth",
         "values": [
           "",
-          "",
-          "+35%"
+          "+87%",
+          "+24%",
+          "+20%",
+          "+34%"
         ]
       },
       {
         "key": "expenses",
         "label": "Expenses",
         "values": [
-          "773",
-          "1,021",
-          "1,344"
+          "382",
+          "772",
+          "958",
+          "998",
+          "1,294"
         ]
       },
       {
         "key": "operating_profit",
         "label": "Operating Profit",
         "values": [
-          "-128",
-          "-62",
-          "-50"
+          "-36",
+          "-127",
+          "-161",
+          "-42",
+          "-12"
         ]
       },
       {
         "key": "opm",
         "label": "OPM %",
         "values": [
+          "-10%",
           "-20%",
-          "-6%",
-          "-3.9%"
+          "-20%",
+          "-4.4%",
+          "-0.9%"
         ]
       },
       {
         "key": "other_income",
         "label": "Other Income",
         "values": [
+          "2",
           "4",
-          "41",
-          "17"
+          "29",
+          "40",
+          "22"
         ]
       },
       {
         "key": "interest",
         "label": "Interest",
         "values": [
+          "2",
           "6",
-          "48",
-          "45"
+          "28",
+          "42",
+          "43"
         ]
       },
       {
         "key": "depreciation",
         "label": "Depreciation",
         "values": [
+          "3",
           "9",
-          "49",
-          "71"
+          "39",
+          "45",
+          "56"
         ]
       },
       {
         "key": "profit_before_tax",
         "label": "Profit before tax",
         "values": [
+          "-39",
           "-138",
-          "-117",
-          "-149"
+          "-199",
+          "-89",
+          "-88"
         ]
       },
       {
         "key": "tax",
         "label": "Tax %",
         "values": [
+          "0%",
+          "0%",
           "0%",
           "0%",
           "0%"
@@ -125,18 +147,22 @@
         "key": "net_profit",
         "label": "Net Profit",
         "values": [
+          "-39",
           "-138",
-          "-117",
-          "-149"
+          "-199",
+          "-89",
+          "-88"
         ]
       },
       {
         "key": "eps_in_rs",
         "label": "EPS in Rs",
         "values": [
-          "-2.69",
-          "-2.02",
-          "-2.45"
+          "-0.76",
+          "-2.68",
+          "-3.85",
+          "-1.74",
+          "-1.71"
         ]
       },
       {
@@ -145,11 +171,13 @@
         "values": [
           "0%",
           "0%",
+          "0%",
+          "0%",
           "0%"
         ]
       }
     ],
-    "source_url": "https://www.screener.in/company/ATOMBERG/consolidated/"
+    "source_url": "https://www.screener.in/company/ATOMBERG/"
   },
   "growth": {
     "cards": [
@@ -175,7 +203,7 @@
           {
             "key": "ttm",
             "label": "TTM:",
-            "value": 35.0
+            "value": 34.0
           }
         ]
       },
@@ -196,12 +224,12 @@
           {
             "key": "3y",
             "label": "3 Years:",
-            "value": 5.0
+            "value": 13.0
           },
           {
             "key": "ttm",
             "label": "TTM:",
-            "value": -5.0
+            "value": 21.0
           }
         ]
       },
@@ -243,17 +271,17 @@
           {
             "key": "5y",
             "label": "5 Years:",
-            "value": null
+            "value": -61.0
           },
           {
             "key": "3y",
             "label": "3 Years:",
-            "value": null
+            "value": -65.0
           },
           {
             "key": "last",
             "label": "Last Year:",
-            "value": -71.0
+            "value": -38.0
           }
         ]
       }
@@ -345,8 +373,8 @@
       ]
     }
   },
-  "generated_at": "2026-12-21T16:35:29.683729+05:30",
-  "generated_at_ist": "21 Dec 2026, 16:35 IST",
+  "generated_at": "2026-12-22T03:56:07.455613+05:30",
+  "generated_at_ist": "22 Dec 2026, 03:56 IST",
   "source": "screener",
   "about": "Atomberg Technologies designs and sells energy-efficient BLDC-motor ceiling fans and other home appliances in India, through online and offline channels.",
   "website": "https://atomberg.com/",
