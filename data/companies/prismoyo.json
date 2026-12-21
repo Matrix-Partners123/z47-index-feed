@@ -4,20 +4,20 @@
   "name": "PRISM (OYO)",
   "exchange": "NSE",
   "screener_url": "https://www.screener.in/company/PRISMOYO/",
-  "mcap_cr": 25994.0,
-  "price": 14.7,
-  "high": null,
-  "low": null,
-  "pe": 25.2,
+  "mcap_cr": 26665.0,
+  "price": 15.1,
+  "high": 16.2,
+  "low": 13.5,
+  "pe": 25.9,
   "roce": 12.0,
   "roe": 18.4,
   "bse_code": "545069",
-  "bse_url": "https://www.bseindia.com/stock-share-price/oravel-stays-ltd/oravel-stays-ltd/545069/",
+  "bse_url": "https://www.bseindia.com/stock-share-price/oravel-stays-ltd/PRISMOYO/545069/",
   "nse_symbol": "PRISMOYO",
   "nse_url": "https://www.nseindia.com/get-quotes/equity?symbol=PRISMOYO",
   "screener_id": "1286334",
-  "ratios_ok": 5,
-  "daily_pct": 13.23,
+  "ratios_ok": 6,
+  "daily_pct": 2.58,
   "screener_consolidated": true,
   "financial_basis": "consolidated",
   "financial_source_url": "https://www.screener.in/company/PRISMOYO/consolidated/",
@@ -158,11 +158,11 @@
         "key": "eps_in_rs",
         "label": "EPS in Rs",
         "values": [
-          "-14.27",
-          "-8.82",
-          "1.64",
-          "1.48",
-          "5.92"
+          "-1.26",
+          "-0.78",
+          "0.15",
+          "0.16",
+          "0.66"
         ]
       },
       {
@@ -287,9 +287,108 @@
       }
     ]
   },
-  "shareholding": null,
-  "generated_at": "2026-12-18T16:16:51.632083+05:30",
-  "generated_at_ist": "18 Dec 2026, 16:16 IST",
+  "shareholding": {
+    "quarterly": {
+      "periods": [
+        "Dec 2026"
+      ],
+      "rows": [
+        {
+          "key": "promoters",
+          "label": "Promoters",
+          "values": [
+            "63.27%"
+          ]
+        },
+        {
+          "key": "fiis",
+          "label": "FIIs",
+          "values": [
+            "18.10%"
+          ]
+        },
+        {
+          "key": "diis",
+          "label": "DIIs",
+          "values": [
+            "4.61%"
+          ]
+        },
+        {
+          "key": "public",
+          "label": "Public",
+          "values": [
+            "13.56%"
+          ]
+        },
+        {
+          "key": "others",
+          "label": "Others",
+          "values": [
+            "0.46%"
+          ]
+        },
+        {
+          "key": "no_of_shareholders",
+          "label": "No. of Shareholders",
+          "values": [
+            "3,21,461"
+          ]
+        }
+      ]
+    },
+    "yearly": {
+      "periods": [
+        "Dec 2026"
+      ],
+      "rows": [
+        {
+          "key": "promoters",
+          "label": "Promoters",
+          "values": [
+            "63.27%"
+          ]
+        },
+        {
+          "key": "fiis",
+          "label": "FIIs",
+          "values": [
+            "18.10%"
+          ]
+        },
+        {
+          "key": "diis",
+          "label": "DIIs",
+          "values": [
+            "4.61%"
+          ]
+        },
+        {
+          "key": "public",
+          "label": "Public",
+          "values": [
+            "13.56%"
+          ]
+        },
+        {
+          "key": "others",
+          "label": "Others",
+          "values": [
+            "0.46%"
+          ]
+        },
+        {
+          "key": "no_of_shareholders",
+          "label": "No. of Shareholders",
+          "values": [
+            "3,21,461"
+          ]
+        }
+      ]
+    }
+  },
+  "generated_at": "2026-12-21T16:25:32.350471+05:30",
+  "generated_at_ist": "21 Dec 2026, 16:25 IST",
   "source": "screener",
   "about": "PRISM (Oravel Stays) is the parent company of OYO, a travel-tech platform that partners with hotels and homes to offer affordable stays in India and international markets.",
   "website": "https://www.prismlife.com/",
