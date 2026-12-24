@@ -4,13 +4,13 @@
   "name": "InCred Holdings",
   "exchange": "NSE",
   "screener_url": "https://www.screener.in/company/INCRDFIN/",
-  "mcap_cr": 10761.0,
+  "mcap_cr": 10786.0,
   "price": 148.0,
   "high": 159.0,
   "low": 127.0,
-  "pe": 19.8,
-  "roce": 10.9,
-  "roe": 10.2,
+  "pe": null,
+  "roce": -0.62,
+  "roe": -0.58,
   "about": "InCred Holdings Limited is a financial services company engaged in merchant banking, debt syndication, debt advisory, corporate consultancy, fund-raising and investment management.[1]",
   "bse_code": "545063",
   "bse_url": "https://www.bseindia.com/stock-share-price/incred-holdings-ltd/INCRDFIN/545063/",
@@ -18,14 +18,14 @@
   "nse_url": "https://www.nseindia.com/get-quotes/equity?symbol=INCRDFIN",
   "screener_id": "1286328",
   "ratios_ok": 5,
-  "daily_pct": 1.55,
-  "screener_consolidated": true,
-  "financial_basis": "consolidated",
-  "financial_source_url": "https://www.screener.in/company/INCRDFIN/consolidated/",
-  "ratios_source_url": "https://www.screener.in/company/INCRDFIN/consolidated/",
+  "daily_pct": 2.02,
+  "screener_consolidated": false,
+  "financial_basis": "standalone",
+  "financial_source_url": "https://www.screener.in/company/INCRDFIN/",
+  "ratios_source_url": "https://www.screener.in/company/INCRDFIN/",
   "pl": {
     "unit": "Rs. Crores",
-    "consolidated": true,
+    "consolidated": false,
     "periods": [
       "Mar 2022",
       "Mar 2023",
@@ -38,11 +38,11 @@
         "key": "sales",
         "label": "Sales",
         "values": [
-          "522",
-          "871",
-          "1,292",
-          "1,879",
-          "2,577"
+          "5",
+          "2",
+          "4",
+          "12",
+          "18"
         ]
       },
       {
@@ -50,120 +50,120 @@
         "label": "Sales growth",
         "values": [
           "",
-          "+67%",
-          "+48%",
-          "+45%",
-          "+37%"
+          "-63%",
+          "+123%",
+          "+172%",
+          "+53%"
         ]
       },
       {
         "key": "expenses",
         "label": "Expenses",
         "values": [
-          "250",
-          "260",
-          "404",
-          "740",
-          "1,047"
+          "92",
+          "-6",
+          "4",
+          "4",
+          "14"
         ]
       },
       {
         "key": "operating_profit",
         "label": "Operating Profit",
         "values": [
-          "271",
-          "611",
-          "888",
-          "1,139",
-          "1,530"
+          "-86",
+          "8",
+          "0",
+          "7",
+          "4"
         ]
       },
       {
         "key": "opm",
         "label": "OPM %",
         "values": [
-          "52%",
-          "70%",
-          "69%",
-          "61%",
-          "59%"
+          "-1,631%",
+          "435%",
+          "4.6%",
+          "63%",
+          "20%"
         ]
       },
       {
         "key": "other_income",
         "label": "Other Income",
         "values": [
-          "2",
-          "-50",
-          "-16",
-          "14",
-          "8"
+          "-0",
+          "0",
+          "-18",
+          "0",
+          "0"
         ]
       },
       {
         "key": "interest",
         "label": "Interest",
         "values": [
-          "220",
-          "356",
-          "454",
-          "628",
-          "923"
+          "0",
+          "1",
+          "0",
+          "0",
+          "0"
         ]
       },
       {
         "key": "depreciation",
         "label": "Depreciation",
         "values": [
-          "12",
-          "13",
-          "19",
-          "18",
-          "42"
+          "1",
+          "0",
+          "0",
+          "0",
+          "23"
         ]
       },
       {
         "key": "profit_before_tax",
         "label": "Profit before tax",
         "values": [
-          "42",
-          "191",
-          "400",
-          "507",
-          "573"
+          "-88",
+          "7",
+          "-18",
+          "7",
+          "-19"
         ]
       },
       {
         "key": "tax",
         "label": "Tax %",
         "values": [
-          "26%",
-          "43%",
-          "23%",
-          "26%",
-          "27%"
+          "-26%",
+          "245%",
+          "-70%",
+          "91%",
+          "-7%"
         ]
       },
       {
         "key": "net_profit",
         "label": "Net Profit",
         "values": [
-          "31",
-          "109",
-          "309",
-          "373",
-          "416"
+          "-65",
+          "-10",
+          "-5",
+          "1",
+          "-18"
         ]
       },
       {
         "key": "eps_in_rs",
         "label": "EPS in Rs",
         "values": [
-          "0.46",
-          "1.63",
-          "4.62",
-          "5.56",
-          "6.20"
+          "-0.97",
+          "-0.16",
+          "-0.08",
+          "0.01",
+          "-0.27"
         ]
       },
       {
@@ -178,7 +178,7 @@
         ]
       }
     ],
-    "source_url": "https://www.screener.in/company/INCRDFIN/consolidated/"
+    "source_url": "https://www.screener.in/company/INCRDFIN/"
   },
   "growth": {
     "cards": [
@@ -199,12 +199,12 @@
           {
             "key": "3y",
             "label": "3 Years:",
-            "value": 44.0
+            "value": 110.0
           },
           {
             "key": "ttm",
             "label": "TTM:",
-            "value": 37.0
+            "value": 53.0
           }
         ]
       },
@@ -225,12 +225,12 @@
           {
             "key": "3y",
             "label": "3 Years:",
-            "value": 43.0
+            "value": -35.0
           },
           {
             "key": "ttm",
             "label": "TTM:",
-            "value": 11.0
+            "value": -2948.0
           }
         ]
       },
@@ -272,17 +272,17 @@
           {
             "key": "5y",
             "label": "5 Years:",
-            "value": 9.0
+            "value": -1.0
           },
           {
             "key": "3y",
             "label": "3 Years:",
-            "value": 10.0
+            "value": 0.0
           },
           {
             "key": "last",
             "label": "Last Year:",
-            "value": 10.0
+            "value": -1.0
           }
         ]
       }
@@ -374,8 +374,8 @@
       ]
     }
   },
-  "generated_at": "2026-12-24T16:34:56.404918+05:30",
-  "generated_at_ist": "24 Dec 2026, 16:34 IST",
+  "generated_at": "2026-12-25T03:55:21.301299+05:30",
+  "generated_at_ist": "25 Dec 2026, 03:55 IST",
   "source": "screener",
   "website": "https://www.incredholdings.com/",
   "website_label": "incredholdings.com"
