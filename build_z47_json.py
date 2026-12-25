@@ -330,19 +330,21 @@ def fetch_chart(symbol: str, period1: int, period2: int, interval: str = "1d"):
 
 
 def session_asof(now):
-    """Most recent NSE trading-session date as of `now` (holidays ignored — a rare
-    off-by-a-day on the latest point that self-corrects on the next run).
+    """Most recent NSE trading-session date as of `now` (weekends and NSE_HOLIDAYS skipped).
 
     Yahoo's daily-history endpoint lags the live quote: right after a close (and in
     the pre-open hours) the just-finished session is still NaN in history while
     fast_info already carries it. So we date the live price by the session calendar,
     not by `today` — otherwise a pre-open live price (= yesterday's close) gets
     mislabelled today, creating a phantom future point and a gap."""
-    if now.weekday() < 5 and now.time() >= _time(9, 15):
-        d = now                      # weekday, session has opened → today
+    # On a holiday, dating the quotes to the holiday measured every NSE day change from the
+    # previous session's close to the same price, so all showed 0.00% (25 Dec 2026).
+    trading = lambda d: d.weekday() < 5 and d.date().isoformat() not in NSE_HOLIDAYS
+    if trading(now) and now.time() >= _time(9, 15):
+        d = now                      # session day, session has opened → today
     else:
-        d = now - timedelta(days=1)  # before open / weekend → step back to last weekday
-        while d.weekday() >= 5:
+        d = now - timedelta(days=1)  # before open / weekend / holiday → step back to last session
+        while not trading(d):
             d -= timedelta(days=1)
     return d.date().isoformat()
 
