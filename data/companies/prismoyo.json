@@ -4,13 +4,13 @@
   "name": "PRISM (OYO)",
   "exchange": "NSE",
   "screener_url": "https://www.screener.in/company/PRISMOYO/",
-  "mcap_cr": 30427.0,
-  "price": 17.2,
-  "high": 17.8,
+  "mcap_cr": 29773.0,
+  "price": 16.9,
+  "high": 19.2,
   "low": 13.5,
-  "pe": 50.1,
-  "roce": 3.08,
-  "roe": 3.31,
+  "pe": 28.9,
+  "roce": 12.0,
+  "roe": 18.4,
   "about": "Incorporated in 2012, Oravel Stays Ltd \nis a multinational hospitality company \nthat operates a technology-driven platform connecting property owners with travelers.[1]",
   "bse_code": "545069",
   "bse_url": "https://www.bseindia.com/stock-share-price/oravel-stays-ltd/PRISMOYO/545069/",
@@ -18,14 +18,14 @@
   "nse_url": "https://www.nseindia.com/get-quotes/equity?symbol=PRISMOYO",
   "screener_id": "1286334",
   "ratios_ok": 6,
-  "daily_pct": 14.33,
-  "screener_consolidated": false,
-  "financial_basis": "standalone",
-  "financial_source_url": "https://www.screener.in/company/PRISMOYO/",
-  "ratios_source_url": "https://www.screener.in/company/PRISMOYO/",
+  "daily_pct": -2.2,
+  "screener_consolidated": true,
+  "financial_basis": "consolidated",
+  "financial_source_url": "https://www.screener.in/company/PRISMOYO/consolidated/",
+  "ratios_source_url": "https://www.screener.in/company/PRISMOYO/consolidated/",
   "pl": {
     "unit": "Rs. Crores",
-    "consolidated": false,
+    "consolidated": true,
     "periods": [
       "Mar 2022",
       "Mar 2023",
@@ -38,11 +38,11 @@
         "key": "sales",
         "label": "Sales",
         "values": [
-          "18",
-          "25",
-          "21",
-          "162",
-          "356"
+          "4,781",
+          "5,464",
+          "5,389",
+          "6,253",
+          "9,358"
         ]
       },
       {
@@ -50,135 +50,135 @@
         "label": "Sales growth",
         "values": [
           "",
-          "+43%",
-          "-18%",
-          "+677%",
-          "+119%"
+          "+14%",
+          "-1%",
+          "+16%",
+          "+50%"
         ]
       },
       {
         "key": "expenses",
         "label": "Expenses",
         "values": [
-          "739",
-          "541",
-          "147",
-          "103",
-          "190"
+          "5,871",
+          "5,838",
+          "4,682",
+          "5,217",
+          "6,848"
         ]
       },
       {
         "key": "operating_profit",
         "label": "Operating Profit",
         "values": [
-          "-721",
-          "-516",
-          "-126",
-          "59",
-          "166"
+          "-1,090",
+          "-374",
+          "707",
+          "1,036",
+          "2,510"
         ]
       },
       {
         "key": "opm",
         "label": "OPM %",
         "values": [
-          "-4,042%",
-          "-2,027%",
-          "-605%",
-          "37%",
-          "47%"
+          "-23%",
+          "-7%",
+          "13%",
+          "17%",
+          "27%"
         ]
       },
       {
         "key": "other_income",
         "label": "Other Income",
         "values": [
-          "68",
-          "68",
-          "64",
           "216",
-          "427"
+          "49",
+          "573",
+          "-83",
+          "375"
         ]
       },
       {
         "key": "interest",
         "label": "Interest",
         "values": [
-          "0",
-          "0",
-          "0",
-          "0",
-          "23"
+          "746",
+          "682",
+          "844",
+          "959",
+          "1,414"
         ]
       },
       {
         "key": "depreciation",
         "label": "Depreciation",
         "values": [
-          "14",
-          "16",
-          "8",
-          "8",
-          "4"
+          "299",
+          "280",
+          "200",
+          "484",
+          "1,072"
         ]
       },
       {
         "key": "profit_before_tax",
         "label": "Profit before tax",
         "values": [
-          "-668",
-          "-465",
-          "-70",
-          "268",
-          "565"
+          "-1,919",
+          "-1,286",
+          "236",
+          "-489",
+          "399"
         ]
       },
       {
         "key": "tax",
         "label": "Tax %",
         "values": [
+          "1%",
           "0%",
-          "0%",
-          "0%",
-          "-73%",
-          "-9%"
+          "3%",
+          "-150%",
+          "-149%"
         ]
       },
       {
         "key": "net_profit",
         "label": "Net Profit",
         "values": [
-          "-668",
-          "-465",
-          "-70",
-          "464",
-          "616"
+          "-1,942",
+          "-1,287",
+          "230",
+          "245",
+          "994"
         ]
       },
       {
         "key": "eps_in_rs",
         "label": "EPS in Rs",
         "values": [
-          "-0.44",
-          "-0.31",
-          "-0.05",
-          "0.31",
-          "0.41"
+          "-1.26",
+          "-0.78",
+          "0.15",
+          "0.16",
+          "0.66"
         ]
       },
       {
         "key": "dividend_payout",
         "label": "Dividend Payout %",
         "values": [
-          "0%",
-          "0%",
-          "0%",
-          "0%",
-          "0%"
+          "-0%",
+          "-0%",
+          "-0%",
+          "-0%",
+          "-0%"
         ]
       }
     ],
-    "source_url": "https://www.screener.in/company/PRISMOYO/"
+    "source_url": "https://www.screener.in/company/PRISMOYO/consolidated/"
   },
   "growth": {
     "cards": [
@@ -199,12 +199,12 @@
           {
             "key": "3y",
             "label": "3 Years:",
-            "value": 141.0
+            "value": 20.0
           },
           {
             "key": "ttm",
             "label": "TTM:",
-            "value": 119.0
+            "value": 50.0
           }
         ]
       },
@@ -225,12 +225,12 @@
           {
             "key": "3y",
             "label": "3 Years:",
-            "value": 50.0
+            "value": 43.0
           },
           {
             "key": "ttm",
             "label": "TTM:",
-            "value": 35.0
+            "value": 156.0
           }
         ]
       },
@@ -272,17 +272,17 @@
           {
             "key": "5y",
             "label": "5 Years:",
-            "value": 0.0
+            "value": -11.0
           },
           {
             "key": "3y",
             "label": "3 Years:",
-            "value": 2.0
+            "value": 12.0
           },
           {
             "key": "last",
             "label": "Last Year:",
-            "value": 3.0
+            "value": 18.0
           }
         ]
       }
@@ -388,8 +388,8 @@
       ]
     }
   },
-  "generated_at": "2026-12-26T04:06:12.154751+05:30",
-  "generated_at_ist": "26 Dec 2026, 04:06 IST",
+  "generated_at": "2026-12-28T16:26:22.293545+05:30",
+  "generated_at_ist": "28 Dec 2026, 16:26 IST",
   "source": "screener",
   "website": "https://www.prismlife.com/",
   "website_label": "prismlife.com"
