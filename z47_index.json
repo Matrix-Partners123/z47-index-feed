@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T12:16:00+05:30",
-    "generated_at_ist": "29 Dec 2026, 12:16 IST",
+    "generated_at": "2026-12-29T12:31:03+05:30",
+    "generated_at_ist": "29 Dec 2026, 12:31 IST",
     "market_open": true,
     "data_as_of": "2026-12-29",
     "pricing_mode": "scheduled_snapshot",
     "index_currency": "INR",
     "currency_methodology_effective_date": "2026-09-29",
     "usdinr": {
-      "value": 93.61,
-      "daily_pct": 0.14,
-      "as_of": "12:18 IST"
+      "value": 93.62,
+      "daily_pct": 0.16,
+      "as_of": "12:33 IST"
     },
     "base_date": "2024-01-02",
     "anchor_date": "2026-12-18",
@@ -35,29 +35,29 @@
     ]
   },
   "index": {
-    "value": 141.27,
-    "value_mcap": 157.68,
-    "daily_pct": 0.16,
+    "value": 141.19,
+    "value_mcap": 157.53,
+    "daily_pct": 0.11,
     "returns": {
-      "1M": 0.42,
-      "3M": 7.15,
-      "6M": 10.01,
-      "1Y": 5.87,
-      "YTD": 6.4,
-      "since_base": 41.27
+      "1M": 0.36,
+      "3M": 7.09,
+      "6M": 9.95,
+      "1Y": 5.81,
+      "YTD": 6.34,
+      "since_base": 41.19
     }
   },
   "benchmark": {
     "name": "NIFTY 500",
-    "value": 23629.3,
-    "indexed": 121.69,
+    "value": 23617.2,
+    "indexed": 121.62,
     "returns": {
-      "1M": -3.12,
-      "3M": 7.06,
-      "6M": 1.57,
-      "1Y": -0.22,
-      "YTD": -1.01,
-      "since_base": 21.69
+      "1M": -3.17,
+      "3M": 7.0,
+      "6M": 1.51,
+      "1Y": -0.27,
+      "YTD": -1.07,
+      "since_base": 21.62
     }
   },
   "history": [
@@ -3908,8 +3908,8 @@
     },
     {
       "date": "2026-12-29",
-      "z47": 141.2689,
-      "nifty500": 121.6851
+      "z47": 141.1889,
+      "nifty500": 121.6228
     }
   ],
   "constituents": [
@@ -3921,20 +3921,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 74.43,
-      "price": 407.95,
+      "price": 407.6,
       "ccy": "INR",
-      "daily_pct": -1.02,
-      "ret_1m": 6.85,
-      "ret_3m": 27.48,
-      "ret_6m": 45.85,
-      "ret_1y": 44.23,
-      "ret_ytd": 43.75,
-      "since_pct": 227.67,
-      "mcap_mn": 3938292.0,
-      "mcap_cr": 393829.2,
-      "mcap_usd_mn": 42071.3,
+      "daily_pct": -1.1,
+      "ret_1m": 6.76,
+      "ret_3m": 27.38,
+      "ret_6m": 45.73,
+      "ret_1y": 44.1,
+      "ret_ytd": 43.62,
+      "since_pct": 227.39,
+      "mcap_mn": 3934913.1,
+      "mcap_cr": 393491.3,
+      "mcap_usd_mn": 42030.7,
       "detail_url": "/z47-forty-seven/eternal",
-      "index_weight_pct": 10.111622
+      "index_weight_pct": 10.10867
     },
     {
       "num": 2,
@@ -3944,20 +3944,20 @@
       "exchange": "NSE",
       "sector": "Fintech / Financial Services",
       "float_pct": 9.71,
-      "price": 245.6,
+      "price": 245.49,
       "ccy": "INR",
-      "daily_pct": 2.25,
-      "ret_1m": 9.43,
-      "ret_3m": 33.54,
-      "ret_6m": 19.18,
-      "ret_1y": 51.5,
-      "ret_ytd": 58.15,
-      "since_pct": 87.01,
-      "mcap_mn": 1542081.5,
-      "mcap_cr": 154208.2,
-      "mcap_usd_mn": 16473.5,
+      "daily_pct": 2.2,
+      "ret_1m": 9.38,
+      "ret_3m": 33.48,
+      "ret_6m": 19.12,
+      "ret_1y": 51.43,
+      "ret_ytd": 58.07,
+      "since_pct": 86.93,
+      "mcap_mn": 1541390.8,
+      "mcap_cr": 154139.1,
+      "mcap_usd_mn": 16464.3,
       "detail_url": "/z47-forty-seven/groww",
-      "index_weight_pct": 5.759081
+      "index_weight_pct": 5.759763
     },
     {
       "num": 3,
@@ -3967,20 +3967,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 49.57,
-      "price": 209.6,
+      "price": 209.73,
       "ccy": "INR",
-      "daily_pct": -0.66,
-      "ret_1m": 17.4,
-      "ret_3m": -16.19,
-      "ret_6m": -15.82,
-      "ret_1y": -46.92,
-      "ret_ytd": -46.35,
-      "since_pct": -54.04,
-      "mcap_mn": 578565.6,
-      "mcap_cr": 57856.6,
-      "mcap_usd_mn": 6180.6,
+      "daily_pct": -0.6,
+      "ret_1m": 17.47,
+      "ret_3m": -16.14,
+      "ret_6m": -15.77,
+      "ret_1y": -46.88,
+      "ret_ytd": -46.32,
+      "since_pct": -54.01,
+      "mcap_mn": 578924.4,
+      "mcap_cr": 57892.4,
+      "mcap_usd_mn": 6183.8,
       "detail_url": "/z47-forty-seven/swiggy",
-      "index_weight_pct": 3.907513
+      "index_weight_pct": 3.912151
     },
     {
       "num": 4,
@@ -3990,20 +3990,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 58.77,
-      "price": 1144.1,
+      "price": 1142.9,
       "ccy": "INR",
-      "daily_pct": -0.49,
-      "ret_1m": -5.53,
-      "ret_3m": -6.18,
-      "ret_6m": 11.49,
-      "ret_1y": -15.84,
-      "ret_ytd": -14.68,
-      "since_pct": 11.09,
-      "mcap_mn": 741665.3,
-      "mcap_cr": 74166.5,
-      "mcap_usd_mn": 7922.9,
+      "daily_pct": -0.59,
+      "ret_1m": -5.63,
+      "ret_3m": -6.28,
+      "ret_6m": 11.38,
+      "ret_1y": -15.93,
+      "ret_ytd": -14.77,
+      "since_pct": 10.97,
+      "mcap_mn": 740887.4,
+      "mcap_cr": 74088.7,
+      "mcap_usd_mn": 7913.8,
       "detail_url": "/z47-forty-seven/naukri",
-      "index_weight_pct": 5.115206
+      "index_weight_pct": 5.112736
     },
     {
       "num": 5,
@@ -4013,20 +4013,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 16.81,
-      "price": 718.85,
+      "price": 717.75,
       "ccy": "INR",
-      "daily_pct": 0.22,
-      "ret_1m": -2.08,
-      "ret_3m": 4.93,
-      "ret_6m": 35.53,
-      "ret_1y": 58.91,
-      "ret_ytd": 63.93,
-      "since_pct": 78.33,
-      "mcap_mn": 1251129.8,
-      "mcap_cr": 125113.0,
-      "mcap_usd_mn": 13365.3,
+      "daily_pct": 0.07,
+      "ret_1m": -2.23,
+      "ret_3m": 4.77,
+      "ret_6m": 35.32,
+      "ret_1y": 58.67,
+      "ret_ytd": 63.68,
+      "since_pct": 78.06,
+      "mcap_mn": 1249215.3,
+      "mcap_cr": 124921.5,
+      "mcap_usd_mn": 13343.5,
       "detail_url": "/z47-forty-seven/lenskart",
-      "index_weight_pct": 5.882292
+      "index_weight_pct": 5.876618
     },
     {
       "num": 6,
@@ -4036,20 +4036,20 @@
       "exchange": "NSE",
       "sector": "Fintech / Financial Services",
       "float_pct": 65.52,
-      "price": 1619.5,
+      "price": 1621.3,
       "ccy": "INR",
-      "daily_pct": 0.53,
-      "ret_1m": -11.92,
-      "ret_3m": -3.49,
-      "ret_6m": 33.47,
-      "ret_1y": 23.72,
-      "ret_ytd": 25.38,
-      "since_pct": 150.66,
-      "mcap_mn": 1040571.5,
-      "mcap_cr": 104057.1,
-      "mcap_usd_mn": 11116.0,
+      "daily_pct": 0.65,
+      "ret_1m": -11.82,
+      "ret_3m": -3.38,
+      "ret_6m": 33.62,
+      "ret_1y": 23.86,
+      "ret_ytd": 25.52,
+      "since_pct": 150.94,
+      "mcap_mn": 1041728.1,
+      "mcap_cr": 104172.8,
+      "mcap_usd_mn": 11127.2,
       "detail_url": "/z47-forty-seven/paytm",
-      "index_weight_pct": 9.550408
+      "index_weight_pct": 9.56644
     },
     {
       "num": 7,
@@ -4059,20 +4059,20 @@
       "exchange": "NSE",
       "sector": "B2B",
       "float_pct": 7.79,
-      "price": 240.29,
+      "price": 239.95,
       "ccy": "INR",
-      "daily_pct": 0.51,
-      "ret_1m": 23.69,
+      "daily_pct": 0.37,
+      "ret_1m": 23.51,
       "ret_3m": null,
       "ret_6m": null,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": 73.81,
-      "mcap_mn": 407236.2,
-      "mcap_cr": 40723.6,
-      "mcap_usd_mn": 4350.3,
+      "since_pct": 73.56,
+      "mcap_mn": 406660.0,
+      "mcap_cr": 40666.0,
+      "mcap_usd_mn": 4343.7,
       "detail_url": "/z47-forty-seven/zetwerk",
-      "index_weight_pct": 0.458869
+      "index_weight_pct": 0.458479
     },
     {
       "num": 8,
@@ -4082,20 +4082,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 47.63,
-      "price": 375.35,
+      "price": 374.05,
       "ccy": "INR",
-      "daily_pct": -0.44,
-      "ret_1m": 3.7,
-      "ret_3m": 17.3,
-      "ret_6m": 19.54,
-      "ret_1y": 45.01,
-      "ret_ytd": 41.24,
-      "since_pct": 118.35,
-      "mcap_mn": 1075601.8,
-      "mcap_cr": 107560.2,
-      "mcap_usd_mn": 11490.2,
+      "daily_pct": -0.78,
+      "ret_1m": 3.34,
+      "ret_3m": 16.89,
+      "ret_6m": 19.12,
+      "ret_1y": 44.5,
+      "ret_ytd": 40.75,
+      "since_pct": 117.6,
+      "mcap_mn": 1071876.5,
+      "mcap_cr": 107187.6,
+      "mcap_usd_mn": 11449.2,
       "detail_url": "/z47-forty-seven/nykaa",
-      "index_weight_pct": 8.254435
+      "index_weight_pct": 8.230506
     },
     {
       "num": 9,
@@ -4105,20 +4105,20 @@
       "exchange": "NSE",
       "sector": "Fintech / Financial Services",
       "float_pct": 73.43,
-      "price": 1244.7,
+      "price": 1246.3,
       "ccy": "INR",
-      "daily_pct": 0.46,
-      "ret_1m": 8.23,
-      "ret_3m": 16.99,
-      "ret_6m": -26.0,
-      "ret_1y": -34.58,
-      "ret_ytd": -31.07,
-      "since_pct": 55.41,
-      "mcap_mn": 579744.9,
-      "mcap_cr": 57974.5,
-      "mcap_usd_mn": 6193.2,
+      "daily_pct": 0.59,
+      "ret_1m": 8.37,
+      "ret_3m": 17.14,
+      "ret_6m": -25.91,
+      "ret_1y": -34.49,
+      "ret_ytd": -30.98,
+      "since_pct": 55.61,
+      "mcap_mn": 580490.1,
+      "mcap_cr": 58049.0,
+      "mcap_usd_mn": 6200.5,
       "detail_url": "/z47-forty-seven/policybzr",
-      "index_weight_pct": 6.184427
+      "index_weight_pct": 6.195885
     },
     {
       "num": 10,
@@ -4128,20 +4128,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 6.22,
-      "price": 266.5,
+      "price": 265.9,
       "ccy": "INR",
-      "daily_pct": -0.71,
-      "ret_1m": 1.79,
-      "ret_3m": 17.01,
-      "ret_6m": 39.57,
-      "ret_1y": 38.61,
-      "ret_ytd": 46.77,
-      "since_pct": 56.68,
-      "mcap_mn": 1236629.6,
-      "mcap_cr": 123663.0,
-      "mcap_usd_mn": 13210.4,
+      "daily_pct": -0.93,
+      "ret_1m": 1.56,
+      "ret_3m": 16.75,
+      "ret_6m": 39.25,
+      "ret_1y": 38.3,
+      "ret_ytd": 46.44,
+      "since_pct": 56.33,
+      "mcap_mn": 1233845.4,
+      "mcap_cr": 123384.5,
+      "mcap_usd_mn": 13179.3,
       "detail_url": "/z47-forty-seven/meesho",
-      "index_weight_pct": 6.163749
+      "index_weight_pct": 6.153356
     },
     {
       "num": 11,
@@ -4160,11 +4160,11 @@
       "ret_1y": -31.54,
       "ret_ytd": -31.08,
       "since_pct": 22.91,
-      "mcap_mn": 497069.1,
-      "mcap_cr": 49706.9,
+      "mcap_mn": 497122.2,
+      "mcap_cr": 49712.2,
       "mcap_usd_mn": 5310.0,
       "detail_url": "/z47-forty-seven/mmyt",
-      "index_weight_pct": 2.117945
+      "index_weight_pct": 2.119371
     },
     {
       "num": 12,
@@ -4174,20 +4174,20 @@
       "exchange": "NSE",
       "sector": "Fintech / Financial Services",
       "float_pct": 53.55,
-      "price": 383.9,
+      "price": 383.5,
       "ccy": "INR",
-      "daily_pct": 1.03,
-      "ret_1m": -0.42,
-      "ret_3m": 40.11,
-      "ret_6m": 10.91,
-      "ret_1y": 59.28,
-      "ret_ytd": 62.48,
-      "since_pct": 7.14,
-      "mcap_mn": 351399.8,
-      "mcap_cr": 35140.0,
-      "mcap_usd_mn": 3753.9,
+      "daily_pct": 0.92,
+      "ret_1m": -0.52,
+      "ret_3m": 39.96,
+      "ret_6m": 10.79,
+      "ret_1y": 59.12,
+      "ret_ytd": 62.31,
+      "since_pct": 7.02,
+      "mcap_mn": 351033.7,
+      "mcap_cr": 35103.4,
+      "mcap_usd_mn": 3749.6,
       "detail_url": "/z47-forty-seven/angelone",
-      "index_weight_pct": 2.715295
+      "index_weight_pct": 2.714003
     },
     {
       "num": 13,
@@ -4197,20 +4197,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 16.12,
-      "price": 141.14,
+      "price": 141.05,
       "ccy": "INR",
-      "daily_pct": 0.5,
-      "ret_1m": 2.31,
-      "ret_3m": 14.3,
-      "ret_6m": 5.85,
-      "ret_1y": 7.91,
-      "ret_ytd": 6.42,
-      "since_pct": -9.08,
-      "mcap_mn": 412058.2,
-      "mcap_cr": 41205.8,
-      "mcap_usd_mn": 4401.9,
+      "daily_pct": 0.43,
+      "ret_1m": 2.25,
+      "ret_3m": 14.23,
+      "ret_6m": 5.78,
+      "ret_1y": 7.84,
+      "ret_ytd": 6.35,
+      "since_pct": -9.14,
+      "mcap_mn": 411795.5,
+      "mcap_cr": 41179.5,
+      "mcap_usd_mn": 4398.6,
       "detail_url": "/z47-forty-seven/pwl",
-      "index_weight_pct": 1.196433
+      "index_weight_pct": 1.196348
     },
     {
       "num": 14,
@@ -4220,20 +4220,20 @@
       "exchange": "NSE",
       "sector": "B2B",
       "float_pct": 74.39,
-      "price": 457.5,
+      "price": 456.3,
       "ccy": "INR",
-      "daily_pct": 0.11,
-      "ret_1m": -1.57,
-      "ret_3m": 11.67,
-      "ret_6m": -10.17,
-      "ret_1y": 12.91,
-      "ret_ytd": 14.2,
-      "since_pct": 19.03,
-      "mcap_mn": 343135.0,
-      "mcap_cr": 34313.5,
-      "mcap_usd_mn": 3665.6,
+      "daily_pct": -0.15,
+      "ret_1m": -1.83,
+      "ret_3m": 11.37,
+      "ret_6m": -10.41,
+      "ret_1y": 12.61,
+      "ret_ytd": 13.9,
+      "since_pct": 18.72,
+      "mcap_mn": 342235.0,
+      "mcap_cr": 34223.5,
+      "mcap_usd_mn": 3655.6,
       "detail_url": "/z47-forty-seven/delhivery",
-      "index_weight_pct": 4.038669
+      "index_weight_pct": 4.030358
     },
     {
       "num": 15,
@@ -4243,20 +4243,20 @@
       "exchange": "NSE",
       "sector": "Fintech / Financial Services",
       "float_pct": 25.96,
-      "price": 255.55,
+      "price": 255.35,
       "ccy": "INR",
-      "daily_pct": -1.37,
-      "ret_1m": 1.51,
-      "ret_3m": -1.73,
-      "ret_6m": -18.42,
-      "ret_1y": -25.48,
-      "ret_ytd": -26.31,
-      "since_pct": -16.49,
-      "mcap_mn": 236517.0,
-      "mcap_cr": 23651.7,
-      "mcap_usd_mn": 2526.6,
+      "daily_pct": -1.45,
+      "ret_1m": 1.43,
+      "ret_3m": -1.81,
+      "ret_6m": -18.48,
+      "ret_1y": -25.54,
+      "ret_ytd": -26.37,
+      "since_pct": -16.55,
+      "mcap_mn": 236331.9,
+      "mcap_cr": 23633.2,
+      "mcap_usd_mn": 2524.4,
       "detail_url": "/z47-forty-seven/godigit",
-      "index_weight_pct": 0.915497
+      "index_weight_pct": 0.915299
     },
     {
       "num": 16,
@@ -4266,20 +4266,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 49.83,
-      "price": 2170.8,
+      "price": 2169.7,
       "ccy": "INR",
-      "daily_pct": 0.5,
-      "ret_1m": 8.39,
-      "ret_3m": 52.34,
-      "ret_6m": 89.92,
-      "ret_1y": 202.68,
-      "ret_ytd": 193.95,
-      "since_pct": 618.09,
-      "mcap_mn": 862712.1,
-      "mcap_cr": 86271.2,
-      "mcap_usd_mn": 9216.0,
+      "daily_pct": 0.45,
+      "ret_1m": 8.33,
+      "ret_3m": 52.26,
+      "ret_6m": 89.83,
+      "ret_1y": 202.52,
+      "ret_ytd": 193.8,
+      "since_pct": 617.73,
+      "mcap_mn": 862274.9,
+      "mcap_cr": 86227.5,
+      "mcap_usd_mn": 9210.4,
       "detail_url": "/z47-forty-seven/atherenerg",
-      "index_weight_pct": 4.751014
+      "index_weight_pct": 4.751297
     },
     {
       "num": 17,
@@ -4289,20 +4289,20 @@
       "exchange": "NSE",
       "sector": "Fintech / Financial Services",
       "float_pct": 15.37,
-      "price": 156.7,
+      "price": 156.32,
       "ccy": "INR",
-      "daily_pct": 1.4,
-      "ret_1m": -6.49,
-      "ret_3m": -8.78,
-      "ret_6m": -1.96,
-      "ret_1y": -33.47,
-      "ret_ytd": -33.35,
-      "since_pct": -37.54,
-      "mcap_mn": 180528.5,
-      "mcap_cr": 18052.9,
-      "mcap_usd_mn": 1928.5,
+      "daily_pct": 1.16,
+      "ret_1m": -6.71,
+      "ret_3m": -9.01,
+      "ret_6m": -2.2,
+      "ret_1y": -33.63,
+      "ret_ytd": -33.51,
+      "since_pct": -37.69,
+      "mcap_mn": 180090.7,
+      "mcap_cr": 18009.1,
+      "mcap_usd_mn": 1923.6,
       "detail_url": "/z47-forty-seven/pinelabs",
-      "index_weight_pct": 1.290577
+      "index_weight_pct": 1.288177
     },
     {
       "num": 18,
@@ -4321,11 +4321,11 @@
       "ret_1y": -13.03,
       "ret_ytd": -7.33,
       "since_pct": -51.31,
-      "mcap_mn": 263980.2,
-      "mcap_cr": 26398.0,
+      "mcap_mn": 264008.4,
+      "mcap_cr": 26400.8,
       "mcap_usd_mn": 2820.0,
       "detail_url": "/z47-forty-seven/frsh",
-      "index_weight_pct": 3.167006
+      "index_weight_pct": 3.169139
     },
     {
       "num": 19,
@@ -4335,20 +4335,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 21.81,
-      "price": 200.85,
+      "price": 202.25,
       "ccy": "INR",
-      "daily_pct": -0.52,
-      "ret_1m": 6.91,
-      "ret_3m": 27.54,
-      "ret_6m": 52.29,
-      "ret_1y": 56.78,
-      "ret_ytd": 52.91,
-      "since_pct": 20.39,
-      "mcap_mn": 341783.1,
-      "mcap_cr": 34178.3,
-      "mcap_usd_mn": 3651.1,
+      "daily_pct": 0.17,
+      "ret_1m": 7.66,
+      "ret_3m": 28.43,
+      "ret_6m": 53.35,
+      "ret_1y": 57.87,
+      "ret_ytd": 53.98,
+      "since_pct": 21.23,
+      "mcap_mn": 344165.4,
+      "mcap_cr": 34416.5,
+      "mcap_usd_mn": 3676.2,
       "detail_url": "/z47-forty-seven/urbanco",
-      "index_weight_pct": 1.048944
+      "index_weight_pct": 1.056854
     },
     {
       "num": 20,
@@ -4358,20 +4358,20 @@
       "exchange": "NSE",
       "sector": "B2B",
       "float_pct": 31.36,
-      "price": 1493.3,
+      "price": 1492.2,
       "ccy": "INR",
-      "daily_pct": 0.86,
-      "ret_1m": -2.56,
-      "ret_3m": -11.39,
-      "ret_6m": -2.16,
-      "ret_1y": -11.06,
-      "ret_ytd": -8.04,
-      "since_pct": 6.19,
-      "mcap_mn": 162157.2,
-      "mcap_cr": 16215.7,
-      "mcap_usd_mn": 1732.3,
+      "daily_pct": 0.78,
+      "ret_1m": -2.64,
+      "ret_3m": -11.45,
+      "ret_6m": -2.23,
+      "ret_1y": -11.13,
+      "ret_ytd": -8.1,
+      "since_pct": 6.11,
+      "mcap_mn": 162037.7,
+      "mcap_cr": 16203.8,
+      "mcap_usd_mn": 1730.8,
       "detail_url": "/z47-forty-seven/tbotek",
-      "index_weight_pct": 0.719397
+      "index_weight_pct": 0.719274
     },
     {
       "num": 21,
@@ -4381,20 +4381,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 42.29,
-      "price": 166.87,
+      "price": 165.94,
       "ccy": "INR",
-      "daily_pct": -1.98,
-      "ret_1m": -1.07,
-      "ret_3m": -7.26,
-      "ret_6m": -26.26,
-      "ret_1y": -41.48,
-      "ret_ytd": -41.87,
-      "since_pct": -75.43,
-      "mcap_mn": 87243.6,
-      "mcap_cr": 8724.4,
-      "mcap_usd_mn": 932.0,
+      "daily_pct": -2.53,
+      "ret_1m": -1.62,
+      "ret_3m": -7.78,
+      "ret_6m": -26.67,
+      "ret_1y": -41.81,
+      "ret_ytd": -42.19,
+      "since_pct": -75.56,
+      "mcap_mn": 86757.3,
+      "mcap_cr": 8675.7,
+      "mcap_usd_mn": 926.7,
       "detail_url": "/z47-forty-seven/firstcry",
-      "index_weight_pct": 0.565875
+      "index_weight_pct": 0.56304
     },
     {
       "num": 22,
@@ -4404,20 +4404,20 @@
       "exchange": "NSE",
       "sector": "Fintech / Financial Services",
       "float_pct": 54.11,
-      "price": 148.98,
+      "price": 149.08,
       "ccy": "INR",
-      "daily_pct": 1.56,
+      "daily_pct": 1.63,
       "ret_1m": null,
       "ret_3m": null,
       "ret_6m": null,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": 5.59,
-      "mcap_mn": 108350.0,
-      "mcap_cr": 10835.0,
-      "mcap_usd_mn": 1157.5,
+      "since_pct": 5.66,
+      "mcap_mn": 108422.7,
+      "mcap_cr": 10842.3,
+      "mcap_usd_mn": 1158.1,
       "detail_url": "/z47-forty-seven/incrdfin",
-      "index_weight_pct": 0.849688
+      "index_weight_pct": 0.85074
     },
     {
       "num": 23,
@@ -4427,20 +4427,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 45.42,
-      "price": 29.27,
+      "price": 29.26,
       "ccy": "INR",
-      "daily_pct": 4.13,
-      "ret_1m": -7.96,
-      "ret_3m": -20.72,
-      "ret_6m": -35.68,
-      "ret_1y": -17.39,
-      "ret_ytd": -21.99,
-      "since_pct": -67.91,
-      "mcap_mn": 146360.4,
-      "mcap_cr": 14636.0,
-      "mcap_usd_mn": 1563.5,
+      "daily_pct": 4.09,
+      "ret_1m": -7.99,
+      "ret_3m": -20.75,
+      "ret_6m": -35.71,
+      "ret_1y": -17.41,
+      "ret_ytd": -22.01,
+      "since_pct": -67.92,
+      "mcap_mn": 146310.4,
+      "mcap_cr": 14631.0,
+      "mcap_usd_mn": 1562.8,
       "detail_url": "/z47-forty-seven/olaelec",
-      "index_weight_pct": 0.834348
+      "index_weight_pct": 0.834536
     },
     {
       "num": 24,
@@ -4450,20 +4450,20 @@
       "exchange": "NSE",
       "sector": "B2B",
       "float_pct": 50.77,
-      "price": 1437.5,
+      "price": 1435.7,
       "ccy": "INR",
-      "daily_pct": 0.32,
-      "ret_1m": -6.71,
-      "ret_3m": -11.76,
-      "ret_6m": -24.22,
-      "ret_1y": -34.64,
-      "ret_ytd": -34.48,
-      "since_pct": -47.25,
-      "mcap_mn": 86450.6,
-      "mcap_cr": 8645.1,
-      "mcap_usd_mn": 923.5,
+      "daily_pct": 0.2,
+      "ret_1m": -6.83,
+      "ret_3m": -11.87,
+      "ret_6m": -24.31,
+      "ret_1y": -34.72,
+      "ret_ytd": -34.57,
+      "since_pct": -47.32,
+      "mcap_mn": 86342.4,
+      "mcap_cr": 8634.2,
+      "mcap_usd_mn": 922.3,
       "detail_url": "/z47-forty-seven/indiamart",
-      "index_weight_pct": 0.541227
+      "index_weight_pct": 0.540856
     },
     {
       "num": 25,
@@ -4473,20 +4473,20 @@
       "exchange": "NSE",
       "sector": "Fintech / Financial Services",
       "float_pct": 65.56,
-      "price": 348.05,
+      "price": 347.3,
       "ccy": "INR",
-      "daily_pct": 0.55,
-      "ret_1m": -11.72,
-      "ret_3m": -32.66,
-      "ret_6m": -36.01,
-      "ret_1y": -35.74,
-      "ret_ytd": -34.86,
-      "since_pct": -52.63,
-      "mcap_mn": 102795.5,
-      "mcap_cr": 10279.5,
-      "mcap_usd_mn": 1098.1,
+      "daily_pct": 0.33,
+      "ret_1m": -11.91,
+      "ret_3m": -32.8,
+      "ret_6m": -36.15,
+      "ret_1y": -35.88,
+      "ret_ytd": -35.01,
+      "since_pct": -52.73,
+      "mcap_mn": 102573.9,
+      "mcap_cr": 10257.4,
+      "mcap_usd_mn": 1095.6,
       "detail_url": "/z47-forty-seven/fivestar",
-      "index_weight_pct": 1.038164
+      "index_weight_pct": 1.036514
     },
     {
       "num": 26,
@@ -4496,20 +4496,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 87.96,
-      "price": 2356.1,
+      "price": 2362.4,
       "ccy": "INR",
-      "daily_pct": 2.42,
-      "ret_1m": -7.1,
-      "ret_3m": -18.75,
-      "ret_6m": -14.07,
-      "ret_1y": -12.54,
-      "ret_ytd": -16.73,
-      "since_pct": 226.33,
-      "mcap_mn": 114670.4,
-      "mcap_cr": 11467.0,
-      "mcap_usd_mn": 1225.0,
+      "daily_pct": 2.69,
+      "ret_1m": -6.85,
+      "ret_3m": -18.53,
+      "ret_6m": -13.84,
+      "ret_1y": -12.31,
+      "ret_ytd": -16.51,
+      "since_pct": 227.2,
+      "mcap_mn": 114977.0,
+      "mcap_cr": 11497.7,
+      "mcap_usd_mn": 1228.1,
       "detail_url": "/z47-forty-seven/cartrade",
-      "index_weight_pct": 1.437566
+      "index_weight_pct": 1.442227
     },
     {
       "num": 27,
@@ -4519,20 +4519,20 @@
       "exchange": "NSE",
       "sector": "SaaS / AI",
       "float_pct": 43.69,
-      "price": 1568.0,
+      "price": 1567.7,
       "ccy": "INR",
-      "daily_pct": 1.51,
-      "ret_1m": -4.81,
-      "ret_3m": 3.77,
-      "ret_6m": 7.53,
-      "ret_1y": -10.85,
-      "ret_ytd": -11.98,
-      "since_pct": 18.78,
-      "mcap_mn": 225649.9,
-      "mcap_cr": 22565.0,
-      "mcap_usd_mn": 2410.5,
+      "daily_pct": 1.49,
+      "ret_1m": -4.83,
+      "ret_3m": 3.75,
+      "ret_6m": 7.51,
+      "ret_1y": -10.87,
+      "ret_ytd": -12.0,
+      "since_pct": 18.76,
+      "mcap_mn": 225606.7,
+      "mcap_cr": 22560.7,
+      "mcap_usd_mn": 2409.8,
       "detail_url": "/z47-forty-seven/affle",
-      "index_weight_pct": 1.393212
+      "index_weight_pct": 1.393735
     },
     {
       "num": 28,
@@ -4542,20 +4542,20 @@
       "exchange": "NSE",
       "sector": "B2B",
       "float_pct": 57.32,
-      "price": 525.0,
+      "price": 524.85,
       "ccy": "INR",
-      "daily_pct": -0.96,
-      "ret_1m": 2.34,
-      "ret_3m": -13.64,
-      "ret_6m": -4.66,
-      "ret_1y": -20.44,
-      "ret_ytd": -22.17,
-      "since_pct": 101.88,
-      "mcap_mn": 97709.4,
-      "mcap_cr": 9770.9,
-      "mcap_usd_mn": 1043.8,
+      "daily_pct": -0.99,
+      "ret_1m": 2.31,
+      "ret_3m": -13.66,
+      "ret_6m": -4.69,
+      "ret_1y": -20.47,
+      "ret_ytd": -22.19,
+      "since_pct": 101.83,
+      "mcap_mn": 97681.5,
+      "mcap_cr": 9768.2,
+      "mcap_usd_mn": 1043.4,
       "detail_url": "/z47-forty-seven/blackbuck",
-      "index_weight_pct": 0.813887
+      "index_weight_pct": 0.814115
     },
     {
       "num": 29,
@@ -4565,20 +4565,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 61.16,
-      "price": 367.65,
+      "price": 369.55,
       "ccy": "INR",
-      "daily_pct": -2.13,
-      "ret_1m": -5.77,
-      "ret_3m": -6.41,
-      "ret_6m": 20.44,
-      "ret_1y": 45.14,
-      "ret_ytd": 31.3,
-      "since_pct": 71.59,
-      "mcap_mn": 150071.6,
-      "mcap_cr": 15007.2,
-      "mcap_usd_mn": 1603.2,
+      "daily_pct": -1.62,
+      "ret_1m": -5.28,
+      "ret_3m": -5.93,
+      "ret_6m": 21.06,
+      "ret_1y": 45.89,
+      "ret_ytd": 31.98,
+      "since_pct": 72.48,
+      "mcap_mn": 150847.2,
+      "mcap_cr": 15084.7,
+      "mcap_usd_mn": 1611.3,
       "detail_url": "/z47-forty-seven/nazara",
-      "index_weight_pct": 1.235738
+      "index_weight_pct": 1.242828
     },
     {
       "num": 30,
@@ -4588,20 +4588,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 19.08,
-      "price": 177.55,
+      "price": 178.0,
       "ccy": "INR",
-      "daily_pct": -1.31,
+      "daily_pct": -1.06,
       "ret_1m": null,
       "ret_3m": null,
       "ret_6m": null,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": -0.29,
-      "mcap_mn": 97455.2,
-      "mcap_cr": 9745.5,
-      "mcap_usd_mn": 1041.1,
+      "since_pct": -0.04,
+      "mcap_mn": 97702.2,
+      "mcap_cr": 9770.2,
+      "mcap_usd_mn": 1043.6,
       "detail_url": "/z47-forty-seven/atomberg",
-      "index_weight_pct": 0.268827
+      "index_weight_pct": 0.269661
     },
     {
       "num": 31,
@@ -4611,20 +4611,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 48.82,
-      "price": 152.0,
+      "price": 152.2,
       "ccy": "INR",
-      "daily_pct": 0.93,
-      "ret_1m": -8.67,
-      "ret_3m": -6.69,
-      "ret_6m": -29.98,
-      "ret_1y": -39.91,
-      "ret_ytd": -36.89,
-      "since_pct": -8.28,
-      "mcap_mn": 66910.2,
-      "mcap_cr": 6691.0,
-      "mcap_usd_mn": 714.8,
+      "daily_pct": 1.06,
+      "ret_1m": -8.55,
+      "ret_3m": -6.56,
+      "ret_6m": -29.88,
+      "ret_1y": -39.83,
+      "ret_ytd": -36.81,
+      "since_pct": -8.16,
+      "mcap_mn": 66998.2,
+      "mcap_cr": 6699.8,
+      "mcap_usd_mn": 715.6,
       "detail_url": "/z47-forty-seven/ixigo",
-      "index_weight_pct": 0.440785
+      "index_weight_pct": 0.441615
     },
     {
       "num": 32,
@@ -4634,20 +4634,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 41.66,
-      "price": 570.3,
+      "price": 570.1,
       "ccy": "INR",
-      "daily_pct": -0.7,
-      "ret_1m": 7.22,
-      "ret_3m": 32.21,
-      "ret_6m": 21.47,
-      "ret_1y": 105.88,
-      "ret_ytd": 101.09,
-      "since_pct": 33.61,
-      "mcap_mn": 186172.1,
-      "mcap_cr": 18617.2,
-      "mcap_usd_mn": 1988.8,
+      "daily_pct": -0.73,
+      "ret_1m": 7.18,
+      "ret_3m": 32.17,
+      "ret_6m": 21.43,
+      "ret_1y": 105.81,
+      "ret_ytd": 101.02,
+      "since_pct": 33.56,
+      "mcap_mn": 186106.9,
+      "mcap_cr": 18610.7,
+      "mcap_usd_mn": 1987.9,
       "detail_url": "/z47-forty-seven/honasa",
-      "index_weight_pct": 1.217271
+      "index_weight_pct": 1.217534
     },
     {
       "num": 33,
@@ -4657,20 +4657,20 @@
       "exchange": "NSE",
       "sector": "SaaS / AI",
       "float_pct": 20.99,
-      "price": 594.15,
+      "price": 592.75,
       "ccy": "INR",
-      "daily_pct": 3.77,
-      "ret_1m": 1.22,
-      "ret_3m": 8.14,
-      "ret_6m": 10.13,
+      "daily_pct": 3.53,
+      "ret_1m": 0.98,
+      "ret_3m": 7.88,
+      "ret_6m": 9.87,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": 70.61,
-      "mcap_mn": 132258.0,
-      "mcap_cr": 13225.8,
-      "mcap_usd_mn": 1412.9,
+      "since_pct": 70.21,
+      "mcap_mn": 131946.4,
+      "mcap_cr": 13194.6,
+      "mcap_usd_mn": 1409.4,
       "detail_url": "/z47-forty-seven/amagi",
-      "index_weight_pct": 0.390192
+      "index_weight_pct": 0.389494
     },
     {
       "num": 34,
@@ -4680,20 +4680,20 @@
       "exchange": "NSE",
       "sector": "Fintech / Financial Services",
       "float_pct": 8.1,
-      "price": 41.82,
+      "price": 43.25,
       "ccy": "INR",
-      "daily_pct": -1.62,
-      "ret_1m": -25.45,
+      "daily_pct": 1.74,
+      "ret_1m": -22.91,
       "ret_3m": null,
       "ret_6m": null,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": -22.38,
-      "mcap_mn": 73632.7,
-      "mcap_cr": 7363.3,
-      "mcap_usd_mn": 786.6,
+      "since_pct": -19.73,
+      "mcap_mn": 76150.5,
+      "mcap_cr": 7615.1,
+      "mcap_usd_mn": 813.4,
       "detail_url": "/z47-forty-seven/moneyview",
-      "index_weight_pct": 0.086203
+      "index_weight_pct": 0.089201
     },
     {
       "num": 35,
@@ -4703,20 +4703,20 @@
       "exchange": "NSE",
       "sector": "SaaS / AI",
       "float_pct": 51.41,
-      "price": 497.7,
+      "price": 496.35,
       "ccy": "INR",
-      "daily_pct": 0.32,
-      "ret_1m": -24.83,
-      "ret_3m": -41.55,
-      "ret_6m": -47.34,
-      "ret_1y": -25.43,
-      "ret_ytd": -29.1,
-      "since_pct": -30.33,
-      "mcap_mn": 59011.6,
-      "mcap_cr": 5901.2,
-      "mcap_usd_mn": 630.4,
+      "daily_pct": 0.05,
+      "ret_1m": -25.03,
+      "ret_3m": -41.71,
+      "ret_6m": -47.49,
+      "ret_1y": -25.63,
+      "ret_ytd": -29.29,
+      "since_pct": -30.52,
+      "mcap_mn": 58851.5,
+      "mcap_cr": 5885.1,
+      "mcap_usd_mn": 628.6,
       "detail_url": "/z47-forty-seven/rategain",
-      "index_weight_pct": 0.428871
+      "index_weight_pct": 0.42795
     },
     {
       "num": 36,
@@ -4726,20 +4726,20 @@
       "exchange": "NSE",
       "sector": "SaaS / AI",
       "float_pct": 31.56,
-      "price": 798.55,
+      "price": 794.6,
       "ccy": "INR",
-      "daily_pct": -0.76,
-      "ret_1m": -2.56,
-      "ret_3m": -6.94,
-      "ret_6m": -12.66,
-      "ret_1y": -53.41,
-      "ret_ytd": -53.86,
-      "since_pct": -58.6,
-      "mcap_mn": 43766.5,
-      "mcap_cr": 4376.6,
-      "mcap_usd_mn": 467.5,
+      "daily_pct": -1.25,
+      "ret_1m": -3.04,
+      "ret_3m": -7.4,
+      "ret_6m": -13.1,
+      "ret_1y": -53.64,
+      "ret_ytd": -54.09,
+      "since_pct": -58.8,
+      "mcap_mn": 43550.0,
+      "mcap_cr": 4355.0,
+      "mcap_usd_mn": 465.2,
       "detail_url": "/z47-forty-seven/mapmyindia",
-      "index_weight_pct": 0.196292
+      "index_weight_pct": 0.195431
     },
     {
       "num": 37,
@@ -4749,20 +4749,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 36.14,
-      "price": 785.7,
+      "price": 783.5,
       "ccy": "INR",
-      "daily_pct": -0.59,
-      "ret_1m": 12.99,
-      "ret_3m": -1.15,
-      "ret_6m": 37.67,
-      "ret_1y": 63.21,
-      "ret_ytd": 64.84,
-      "since_pct": 43.9,
-      "mcap_mn": 120291.7,
-      "mcap_cr": 12029.2,
-      "mcap_usd_mn": 1285.0,
+      "daily_pct": -0.87,
+      "ret_1m": 12.67,
+      "ret_3m": -1.43,
+      "ret_6m": 37.29,
+      "ret_1y": 62.75,
+      "ret_ytd": 64.38,
+      "since_pct": 43.5,
+      "mcap_mn": 119954.8,
+      "mcap_cr": 11995.5,
+      "mcap_usd_mn": 1281.3,
       "detail_url": "/z47-forty-seven/bluestone",
-      "index_weight_pct": 0.95887
+      "index_weight_pct": 0.956727
     },
     {
       "num": 38,
@@ -4772,20 +4772,20 @@
       "exchange": "NSE",
       "sector": "B2B",
       "float_pct": 20.86,
-      "price": 321.35,
+      "price": 321.4,
       "ccy": "INR",
-      "daily_pct": 2.8,
-      "ret_1m": 3.41,
-      "ret_3m": 14.67,
-      "ret_6m": 39.43,
+      "daily_pct": 2.82,
+      "ret_1m": 3.43,
+      "ret_3m": 14.68,
+      "ret_6m": 39.45,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": 192.19,
-      "mcap_mn": 189001.0,
-      "mcap_cr": 18900.1,
-      "mcap_usd_mn": 2019.0,
+      "since_pct": 192.23,
+      "mcap_mn": 189030.4,
+      "mcap_cr": 18903.0,
+      "mcap_usd_mn": 2019.1,
       "detail_url": "/z47-forty-seven/shadowfax",
-      "index_weight_pct": 0.325991
+      "index_weight_pct": 0.326227
     },
     {
       "num": 39,
@@ -4795,20 +4795,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 14.59,
-      "price": 16.57,
+      "price": 16.54,
       "ccy": "INR",
-      "daily_pct": -1.6,
+      "daily_pct": -1.78,
       "ret_1m": null,
       "ret_3m": null,
       "ret_6m": null,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": 12.87,
-      "mcap_mn": 293308.7,
-      "mcap_cr": 29330.9,
-      "mcap_usd_mn": 3133.3,
+      "since_pct": 12.67,
+      "mcap_mn": 292777.7,
+      "mcap_cr": 29277.8,
+      "mcap_usd_mn": 3127.3,
       "detail_url": "/z47-forty-seven/prismoyo",
-      "index_weight_pct": 0.617517
+      "index_weight_pct": 0.616748
     },
     {
       "num": 40,
@@ -4818,20 +4818,20 @@
       "exchange": "NSE",
       "sector": "Fintech / Financial Services",
       "float_pct": 20.86,
-      "price": 202.17,
+      "price": 202.6,
       "ccy": "INR",
-      "daily_pct": 0.22,
+      "daily_pct": 0.44,
       "ret_1m": null,
       "ret_3m": null,
       "ret_6m": null,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": 4.62,
-      "mcap_mn": 76704.5,
-      "mcap_cr": 7670.4,
-      "mcap_usd_mn": 819.4,
+      "since_pct": 4.84,
+      "mcap_mn": 76867.6,
+      "mcap_cr": 7686.8,
+      "mcap_usd_mn": 821.1,
       "detail_url": "/z47-forty-seven/fibe",
-      "index_weight_pct": 0.231741
+      "index_weight_pct": 0.232365
     },
     {
       "num": 41,
@@ -4841,20 +4841,20 @@
       "exchange": "NSE",
       "sector": "SaaS / AI",
       "float_pct": 41.93,
-      "price": 440.1,
+      "price": 438.8,
       "ccy": "INR",
-      "daily_pct": 0.66,
-      "ret_1m": -15.96,
-      "ret_3m": -32.34,
-      "ret_6m": 13.37,
-      "ret_1y": 125.09,
-      "ret_ytd": 120.14,
-      "since_pct": 537.13,
-      "mcap_mn": 90527.7,
-      "mcap_cr": 9052.8,
-      "mcap_usd_mn": 967.1,
+      "daily_pct": 0.37,
+      "ret_1m": -16.2,
+      "ret_3m": -32.54,
+      "ret_6m": 13.03,
+      "ret_1y": 124.43,
+      "ret_ytd": 119.49,
+      "since_pct": 535.25,
+      "mcap_mn": 90260.3,
+      "mcap_cr": 9026.0,
+      "mcap_usd_mn": 964.1,
       "detail_url": "/z47-forty-seven/e2e",
-      "index_weight_pct": 0.04847
+      "index_weight_pct": 0.048354
     },
     {
       "num": 42,
@@ -4864,20 +4864,20 @@
       "exchange": "NSE",
       "sector": "SaaS / AI",
       "float_pct": 18.77,
-      "price": 465.0,
+      "price": 465.2,
       "ccy": "INR",
-      "daily_pct": 0.09,
-      "ret_1m": -8.66,
-      "ret_3m": -17.03,
-      "ret_6m": -8.49,
-      "ret_1y": -31.51,
-      "ret_ytd": -31.32,
-      "since_pct": -23.33,
-      "mcap_mn": 37040.0,
-      "mcap_cr": 3704.0,
-      "mcap_usd_mn": 395.7,
+      "daily_pct": 0.13,
+      "ret_1m": -8.62,
+      "ret_3m": -17.0,
+      "ret_6m": -8.45,
+      "ret_1y": -31.48,
+      "ret_ytd": -31.29,
+      "since_pct": -23.3,
+      "mcap_mn": 37055.9,
+      "mcap_cr": 3705.6,
+      "mcap_usd_mn": 395.8,
       "detail_url": "/z47-forty-seven/capillary",
-      "index_weight_pct": 0.156497
+      "index_weight_pct": 0.156653
     },
     {
       "num": 43,
@@ -4887,20 +4887,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 11.18,
-      "price": 659.6,
+      "price": 660.85,
       "ccy": "INR",
-      "daily_pct": 1.07,
-      "ret_1m": 11.0,
-      "ret_3m": 29.24,
+      "daily_pct": 1.26,
+      "ret_1m": 11.21,
+      "ret_3m": 29.49,
       "ret_6m": null,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": 23.46,
-      "mcap_mn": 68636.8,
-      "mcap_cr": 6863.7,
-      "mcap_usd_mn": 733.2,
+      "since_pct": 23.7,
+      "mcap_mn": 68766.9,
+      "mcap_cr": 6876.7,
+      "mcap_usd_mn": 734.5,
       "detail_url": "/z47-forty-seven/rentomojo",
-      "index_weight_pct": 0.110987
+      "index_weight_pct": 0.11126
     },
     {
       "num": 44,
@@ -4921,9 +4921,9 @@
       "since_pct": 51.46,
       "mcap_mn": 64780.0,
       "mcap_cr": 6478.0,
-      "mcap_usd_mn": 692.0,
+      "mcap_usd_mn": 691.9,
       "detail_url": "/z47-forty-seven/kissht",
-      "index_weight_pct": 0.217944
+      "index_weight_pct": 0.218068
     },
     {
       "num": 45,
@@ -4933,20 +4933,20 @@
       "exchange": "NSE",
       "sector": "SaaS / AI",
       "float_pct": 20.25,
-      "price": 832.3,
+      "price": 827.75,
       "ccy": "INR",
-      "daily_pct": 3.76,
-      "ret_1m": 2.42,
-      "ret_3m": 12.44,
-      "ret_6m": -7.24,
+      "daily_pct": 3.19,
+      "ret_1m": 1.86,
+      "ret_3m": 11.83,
+      "ret_6m": -7.75,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": -1.75,
-      "mcap_mn": 145413.8,
-      "mcap_cr": 14541.4,
-      "mcap_usd_mn": 1553.4,
+      "since_pct": -2.29,
+      "mcap_mn": 144618.9,
+      "mcap_cr": 14461.9,
+      "mcap_usd_mn": 1544.7,
       "detail_url": "/z47-forty-seven/fractal",
-      "index_weight_pct": 0.419046
+      "index_weight_pct": 0.416992
     },
     {
       "num": 46,
@@ -4956,20 +4956,20 @@
       "exchange": "NSE",
       "sector": "B2B",
       "float_pct": 94.78,
-      "price": 112.48,
+      "price": 112.52,
       "ccy": "INR",
-      "daily_pct": -0.57,
-      "ret_1m": 1.8,
-      "ret_3m": -6.39,
+      "daily_pct": -0.54,
+      "ret_1m": 1.84,
+      "ret_3m": -6.36,
       "ret_6m": null,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": -21.59,
-      "mcap_mn": 81931.2,
-      "mcap_cr": 8193.1,
-      "mcap_usd_mn": 875.2,
+      "since_pct": -21.56,
+      "mcap_mn": 81960.4,
+      "mcap_cr": 8196.0,
+      "mcap_usd_mn": 875.5,
       "detail_url": "/z47-forty-seven/shiprocket",
-      "index_weight_pct": 1.123581
+      "index_weight_pct": 1.124618
     },
     {
       "num": 47,
@@ -4979,20 +4979,20 @@
       "exchange": "NSE",
       "sector": "Consumer / Consumer Tech",
       "float_pct": 20.49,
-      "price": 308.1,
+      "price": 310.1,
       "ccy": "INR",
-      "daily_pct": -0.82,
-      "ret_1m": -14.69,
-      "ret_3m": -2.64,
+      "daily_pct": -0.18,
+      "ret_1m": -14.14,
+      "ret_3m": -2.01,
       "ret_6m": null,
       "ret_1y": null,
       "ret_ytd": null,
-      "since_pct": 69.75,
-      "mcap_mn": 237246.9,
-      "mcap_cr": 23724.7,
-      "mcap_usd_mn": 2534.4,
+      "since_pct": 70.85,
+      "mcap_mn": 238787.0,
+      "mcap_cr": 23878.7,
+      "mcap_usd_mn": 2550.6,
       "detail_url": "/z47-forty-seven/milkymist",
-      "index_weight_pct": 0.702829
+      "index_weight_pct": 0.707792
     }
   ],
   "movers": {
@@ -5003,8 +5003,8 @@
         "sector": "B2B",
         "slug": "zetwerk",
         "detail_url": "/z47-forty-seven/zetwerk",
-        "ret": 23.69,
-        "ret_1m": 23.69
+        "ret": 23.51,
+        "ret_1m": 23.51
       },
       {
         "name": "Swiggy",
@@ -5012,8 +5012,8 @@
         "sector": "Consumer / Consumer Tech",
         "slug": "swiggy",
         "detail_url": "/z47-forty-seven/swiggy",
-        "ret": 17.4,
-        "ret_1m": 17.4
+        "ret": 17.47,
+        "ret_1m": 17.47
       },
       {
         "name": "BlueStone",
@@ -5021,8 +5021,8 @@
         "sector": "Consumer / Consumer Tech",
         "slug": "bluestone",
         "detail_url": "/z47-forty-seven/bluestone",
-        "ret": 12.99,
-        "ret_1m": 12.99
+        "ret": 12.67,
+        "ret_1m": 12.67
       },
       {
         "name": "Rentomojo",
@@ -5030,8 +5030,8 @@
         "sector": "Consumer / Consumer Tech",
         "slug": "rentomojo",
         "detail_url": "/z47-forty-seven/rentomojo",
-        "ret": 11.0,
-        "ret_1m": 11.0
+        "ret": 11.21,
+        "ret_1m": 11.21
       },
       {
         "name": "Groww",
@@ -5039,28 +5039,28 @@
         "sector": "Fintech / Financial Services",
         "slug": "groww",
         "detail_url": "/z47-forty-seven/groww",
-        "ret": 9.43,
-        "ret_1m": 9.43
+        "ret": 9.38,
+        "ret_1m": 9.38
       }
     ],
     "losers": [
-      {
-        "name": "Moneyview",
-        "ticker": "MONEYVIEW",
-        "sector": "Fintech / Financial Services",
-        "slug": "moneyview",
-        "detail_url": "/z47-forty-seven/moneyview",
-        "ret": -25.45,
-        "ret_1m": -25.45
-      },
       {
         "name": "RateGain",
         "ticker": "RATEGAIN",
         "sector": "SaaS / AI",
         "slug": "rategain",
         "detail_url": "/z47-forty-seven/rategain",
-        "ret": -24.83,
-        "ret_1m": -24.83
+        "ret": -25.03,
+        "ret_1m": -25.03
+      },
+      {
+        "name": "Moneyview",
+        "ticker": "MONEYVIEW",
+        "sector": "Fintech / Financial Services",
+        "slug": "moneyview",
+        "detail_url": "/z47-forty-seven/moneyview",
+        "ret": -22.91,
+        "ret_1m": -22.91
       },
       {
         "name": "E2E Networks",
@@ -5068,8 +5068,8 @@
         "sector": "SaaS / AI",
         "slug": "e2e",
         "detail_url": "/z47-forty-seven/e2e",
-        "ret": -15.96,
-        "ret_1m": -15.96
+        "ret": -16.2,
+        "ret_1m": -16.2
       },
       {
         "name": "Freshworks",
@@ -5086,8 +5086,8 @@
         "sector": "Consumer / Consumer Tech",
         "slug": "milkymist",
         "detail_url": "/z47-forty-seven/milkymist",
-        "ret": -14.69,
-        "ret_1m": -14.69
+        "ret": -14.14,
+        "ret_1m": -14.14
       }
     ]
   },
@@ -5100,8 +5100,8 @@
           "sector": "B2B",
           "slug": "zetwerk",
           "detail_url": "/z47-forty-seven/zetwerk",
-          "ret": 23.69,
-          "ret_1m": 23.69
+          "ret": 23.51,
+          "ret_1m": 23.51
         },
         {
           "name": "Swiggy",
@@ -5109,8 +5109,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "swiggy",
           "detail_url": "/z47-forty-seven/swiggy",
-          "ret": 17.4,
-          "ret_1m": 17.4
+          "ret": 17.47,
+          "ret_1m": 17.47
         },
         {
           "name": "BlueStone",
@@ -5118,8 +5118,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "bluestone",
           "detail_url": "/z47-forty-seven/bluestone",
-          "ret": 12.99,
-          "ret_1m": 12.99
+          "ret": 12.67,
+          "ret_1m": 12.67
         },
         {
           "name": "Rentomojo",
@@ -5127,8 +5127,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "rentomojo",
           "detail_url": "/z47-forty-seven/rentomojo",
-          "ret": 11.0,
-          "ret_1m": 11.0
+          "ret": 11.21,
+          "ret_1m": 11.21
         },
         {
           "name": "Groww",
@@ -5136,28 +5136,28 @@
           "sector": "Fintech / Financial Services",
           "slug": "groww",
           "detail_url": "/z47-forty-seven/groww",
-          "ret": 9.43,
-          "ret_1m": 9.43
+          "ret": 9.38,
+          "ret_1m": 9.38
         }
       ],
       "losers": [
-        {
-          "name": "Moneyview",
-          "ticker": "MONEYVIEW",
-          "sector": "Fintech / Financial Services",
-          "slug": "moneyview",
-          "detail_url": "/z47-forty-seven/moneyview",
-          "ret": -25.45,
-          "ret_1m": -25.45
-        },
         {
           "name": "RateGain",
           "ticker": "RATEGAIN",
           "sector": "SaaS / AI",
           "slug": "rategain",
           "detail_url": "/z47-forty-seven/rategain",
-          "ret": -24.83,
-          "ret_1m": -24.83
+          "ret": -25.03,
+          "ret_1m": -25.03
+        },
+        {
+          "name": "Moneyview",
+          "ticker": "MONEYVIEW",
+          "sector": "Fintech / Financial Services",
+          "slug": "moneyview",
+          "detail_url": "/z47-forty-seven/moneyview",
+          "ret": -22.91,
+          "ret_1m": -22.91
         },
         {
           "name": "E2E Networks",
@@ -5165,8 +5165,8 @@
           "sector": "SaaS / AI",
           "slug": "e2e",
           "detail_url": "/z47-forty-seven/e2e",
-          "ret": -15.96,
-          "ret_1m": -15.96
+          "ret": -16.2,
+          "ret_1m": -16.2
         },
         {
           "name": "Freshworks",
@@ -5183,8 +5183,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "milkymist",
           "detail_url": "/z47-forty-seven/milkymist",
-          "ret": -14.69,
-          "ret_1m": -14.69
+          "ret": -14.14,
+          "ret_1m": -14.14
         }
       ]
     },
@@ -5196,8 +5196,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "atherenerg",
           "detail_url": "/z47-forty-seven/atherenerg",
-          "ret": 52.34,
-          "ret_1m": 52.34
+          "ret": 52.26,
+          "ret_1m": 52.26
         },
         {
           "name": "Angel One",
@@ -5205,8 +5205,8 @@
           "sector": "Fintech / Financial Services",
           "slug": "angelone",
           "detail_url": "/z47-forty-seven/angelone",
-          "ret": 40.11,
-          "ret_1m": 40.11
+          "ret": 39.96,
+          "ret_1m": 39.96
         },
         {
           "name": "Groww",
@@ -5214,8 +5214,8 @@
           "sector": "Fintech / Financial Services",
           "slug": "groww",
           "detail_url": "/z47-forty-seven/groww",
-          "ret": 33.54,
-          "ret_1m": 33.54
+          "ret": 33.48,
+          "ret_1m": 33.48
         },
         {
           "name": "Honasa (Mamaearth)",
@@ -5223,8 +5223,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "honasa",
           "detail_url": "/z47-forty-seven/honasa",
-          "ret": 32.21,
-          "ret_1m": 32.21
+          "ret": 32.17,
+          "ret_1m": 32.17
         },
         {
           "name": "Rentomojo",
@@ -5232,8 +5232,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "rentomojo",
           "detail_url": "/z47-forty-seven/rentomojo",
-          "ret": 29.24,
-          "ret_1m": 29.24
+          "ret": 29.49,
+          "ret_1m": 29.49
         }
       ],
       "losers": [
@@ -5243,8 +5243,8 @@
           "sector": "SaaS / AI",
           "slug": "rategain",
           "detail_url": "/z47-forty-seven/rategain",
-          "ret": -41.55,
-          "ret_1m": -41.55
+          "ret": -41.71,
+          "ret_1m": -41.71
         },
         {
           "name": "Five-Star Business Finance",
@@ -5252,8 +5252,8 @@
           "sector": "Fintech / Financial Services",
           "slug": "fivestar",
           "detail_url": "/z47-forty-seven/fivestar",
-          "ret": -32.66,
-          "ret_1m": -32.66
+          "ret": -32.8,
+          "ret_1m": -32.8
         },
         {
           "name": "E2E Networks",
@@ -5261,8 +5261,8 @@
           "sector": "SaaS / AI",
           "slug": "e2e",
           "detail_url": "/z47-forty-seven/e2e",
-          "ret": -32.34,
-          "ret_1m": -32.34
+          "ret": -32.54,
+          "ret_1m": -32.54
         },
         {
           "name": "Ola Electric",
@@ -5270,8 +5270,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "olaelec",
           "detail_url": "/z47-forty-seven/olaelec",
-          "ret": -20.72,
-          "ret_1m": -20.72
+          "ret": -20.75,
+          "ret_1m": -20.75
         },
         {
           "name": "CarTrade",
@@ -5279,8 +5279,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "cartrade",
           "detail_url": "/z47-forty-seven/cartrade",
-          "ret": -18.75,
-          "ret_1m": -18.75
+          "ret": -18.53,
+          "ret_1m": -18.53
         }
       ]
     },
@@ -5292,8 +5292,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "atherenerg",
           "detail_url": "/z47-forty-seven/atherenerg",
-          "ret": 89.92,
-          "ret_1m": 89.92
+          "ret": 89.83,
+          "ret_1m": 89.83
         },
         {
           "name": "Urban Company",
@@ -5301,8 +5301,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "urbanco",
           "detail_url": "/z47-forty-seven/urbanco",
-          "ret": 52.29,
-          "ret_1m": 52.29
+          "ret": 53.35,
+          "ret_1m": 53.35
         },
         {
           "name": "Eternal (Zomato)",
@@ -5310,17 +5310,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "eternal",
           "detail_url": "/z47-forty-seven/eternal",
-          "ret": 45.85,
-          "ret_1m": 45.85
-        },
-        {
-          "name": "Meesho",
-          "ticker": "MEESHO",
-          "sector": "Consumer / Consumer Tech",
-          "slug": "meesho",
-          "detail_url": "/z47-forty-seven/meesho",
-          "ret": 39.57,
-          "ret_1m": 39.57
+          "ret": 45.73,
+          "ret_1m": 45.73
         },
         {
           "name": "Shadowfax",
@@ -5328,8 +5319,17 @@
           "sector": "B2B",
           "slug": "shadowfax",
           "detail_url": "/z47-forty-seven/shadowfax",
-          "ret": 39.43,
-          "ret_1m": 39.43
+          "ret": 39.45,
+          "ret_1m": 39.45
+        },
+        {
+          "name": "Meesho",
+          "ticker": "MEESHO",
+          "sector": "Consumer / Consumer Tech",
+          "slug": "meesho",
+          "detail_url": "/z47-forty-seven/meesho",
+          "ret": 39.25,
+          "ret_1m": 39.25
         }
       ],
       "losers": [
@@ -5339,8 +5339,8 @@
           "sector": "SaaS / AI",
           "slug": "rategain",
           "detail_url": "/z47-forty-seven/rategain",
-          "ret": -47.34,
-          "ret_1m": -47.34
+          "ret": -47.49,
+          "ret_1m": -47.49
         },
         {
           "name": "Five-Star Business Finance",
@@ -5348,8 +5348,8 @@
           "sector": "Fintech / Financial Services",
           "slug": "fivestar",
           "detail_url": "/z47-forty-seven/fivestar",
-          "ret": -36.01,
-          "ret_1m": -36.01
+          "ret": -36.15,
+          "ret_1m": -36.15
         },
         {
           "name": "Ola Electric",
@@ -5357,8 +5357,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "olaelec",
           "detail_url": "/z47-forty-seven/olaelec",
-          "ret": -35.68,
-          "ret_1m": -35.68
+          "ret": -35.71,
+          "ret_1m": -35.71
         },
         {
           "name": "Ixigo",
@@ -5366,8 +5366,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "ixigo",
           "detail_url": "/z47-forty-seven/ixigo",
-          "ret": -29.98,
-          "ret_1m": -29.98
+          "ret": -29.88,
+          "ret_1m": -29.88
         },
         {
           "name": "FirstCry",
@@ -5375,8 +5375,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "firstcry",
           "detail_url": "/z47-forty-seven/firstcry",
-          "ret": -26.26,
-          "ret_1m": -26.26
+          "ret": -26.67,
+          "ret_1m": -26.67
         }
       ]
     },
@@ -5388,8 +5388,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "atherenerg",
           "detail_url": "/z47-forty-seven/atherenerg",
-          "ret": 193.95,
-          "ret_1m": 193.95
+          "ret": 193.8,
+          "ret_1m": 193.8
         },
         {
           "name": "E2E Networks",
@@ -5397,8 +5397,8 @@
           "sector": "SaaS / AI",
           "slug": "e2e",
           "detail_url": "/z47-forty-seven/e2e",
-          "ret": 120.14,
-          "ret_1m": 120.14
+          "ret": 119.49,
+          "ret_1m": 119.49
         },
         {
           "name": "Honasa (Mamaearth)",
@@ -5406,8 +5406,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "honasa",
           "detail_url": "/z47-forty-seven/honasa",
-          "ret": 101.09,
-          "ret_1m": 101.09
+          "ret": 101.02,
+          "ret_1m": 101.02
         },
         {
           "name": "BlueStone",
@@ -5415,8 +5415,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "bluestone",
           "detail_url": "/z47-forty-seven/bluestone",
-          "ret": 64.84,
-          "ret_1m": 64.84
+          "ret": 64.38,
+          "ret_1m": 64.38
         },
         {
           "name": "Lenskart",
@@ -5424,8 +5424,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "lenskart",
           "detail_url": "/z47-forty-seven/lenskart",
-          "ret": 63.93,
-          "ret_1m": 63.93
+          "ret": 63.68,
+          "ret_1m": 63.68
         }
       ],
       "losers": [
@@ -5435,8 +5435,8 @@
           "sector": "SaaS / AI",
           "slug": "mapmyindia",
           "detail_url": "/z47-forty-seven/mapmyindia",
-          "ret": -53.86,
-          "ret_1m": -53.86
+          "ret": -54.09,
+          "ret_1m": -54.09
         },
         {
           "name": "Swiggy",
@@ -5444,8 +5444,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "swiggy",
           "detail_url": "/z47-forty-seven/swiggy",
-          "ret": -46.35,
-          "ret_1m": -46.35
+          "ret": -46.32,
+          "ret_1m": -46.32
         },
         {
           "name": "FirstCry",
@@ -5453,8 +5453,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "firstcry",
           "detail_url": "/z47-forty-seven/firstcry",
-          "ret": -41.87,
-          "ret_1m": -41.87
+          "ret": -42.19,
+          "ret_1m": -42.19
         },
         {
           "name": "Ixigo",
@@ -5462,8 +5462,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "ixigo",
           "detail_url": "/z47-forty-seven/ixigo",
-          "ret": -36.89,
-          "ret_1m": -36.89
+          "ret": -36.81,
+          "ret_1m": -36.81
         },
         {
           "name": "Five-Star Business Finance",
@@ -5471,8 +5471,8 @@
           "sector": "Fintech / Financial Services",
           "slug": "fivestar",
           "detail_url": "/z47-forty-seven/fivestar",
-          "ret": -34.86,
-          "ret_1m": -34.86
+          "ret": -35.01,
+          "ret_1m": -35.01
         }
       ]
     },
@@ -5484,8 +5484,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "atherenerg",
           "detail_url": "/z47-forty-seven/atherenerg",
-          "ret": 202.68,
-          "ret_1m": 202.68
+          "ret": 202.52,
+          "ret_1m": 202.52
         },
         {
           "name": "E2E Networks",
@@ -5493,8 +5493,8 @@
           "sector": "SaaS / AI",
           "slug": "e2e",
           "detail_url": "/z47-forty-seven/e2e",
-          "ret": 125.09,
-          "ret_1m": 125.09
+          "ret": 124.43,
+          "ret_1m": 124.43
         },
         {
           "name": "Honasa (Mamaearth)",
@@ -5502,8 +5502,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "honasa",
           "detail_url": "/z47-forty-seven/honasa",
-          "ret": 105.88,
-          "ret_1m": 105.88
+          "ret": 105.81,
+          "ret_1m": 105.81
         },
         {
           "name": "BlueStone",
@@ -5511,8 +5511,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "bluestone",
           "detail_url": "/z47-forty-seven/bluestone",
-          "ret": 63.21,
-          "ret_1m": 63.21
+          "ret": 62.75,
+          "ret_1m": 62.75
         },
         {
           "name": "Angel One",
@@ -5520,8 +5520,8 @@
           "sector": "Fintech / Financial Services",
           "slug": "angelone",
           "detail_url": "/z47-forty-seven/angelone",
-          "ret": 59.28,
-          "ret_1m": 59.28
+          "ret": 59.12,
+          "ret_1m": 59.12
         }
       ],
       "losers": [
@@ -5531,8 +5531,8 @@
           "sector": "SaaS / AI",
           "slug": "mapmyindia",
           "detail_url": "/z47-forty-seven/mapmyindia",
-          "ret": -53.41,
-          "ret_1m": -53.41
+          "ret": -53.64,
+          "ret_1m": -53.64
         },
         {
           "name": "Swiggy",
@@ -5540,8 +5540,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "swiggy",
           "detail_url": "/z47-forty-seven/swiggy",
-          "ret": -46.92,
-          "ret_1m": -46.92
+          "ret": -46.88,
+          "ret_1m": -46.88
         },
         {
           "name": "FirstCry",
@@ -5549,8 +5549,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "firstcry",
           "detail_url": "/z47-forty-seven/firstcry",
-          "ret": -41.48,
-          "ret_1m": -41.48
+          "ret": -41.81,
+          "ret_1m": -41.81
         },
         {
           "name": "Ixigo",
@@ -5558,8 +5558,8 @@
           "sector": "Consumer / Consumer Tech",
           "slug": "ixigo",
           "detail_url": "/z47-forty-seven/ixigo",
-          "ret": -39.91,
-          "ret_1m": -39.91
+          "ret": -39.83,
+          "ret_1m": -39.83
         },
         {
           "name": "Five-Star Business Finance",
@@ -5567,8 +5567,8 @@
           "sector": "Fintech / Financial Services",
           "slug": "fivestar",
           "detail_url": "/z47-forty-seven/fivestar",
-          "ret": -35.74,
-          "ret_1m": -35.74
+          "ret": -35.88,
+          "ret_1m": -35.88
         }
       ]
     }
@@ -5578,45 +5578,45 @@
       "name": "Consumer / Consumer Tech",
       "count": 21,
       "weight_pct": 65.0,
-      "avg_ret_1m": 1.72,
+      "avg_ret_1m": 1.75,
       "top_mover": {
         "name": "Swiggy",
-        "ret_1m": 17.4
+        "ret_1m": 17.47
       },
-      "index_weight_pct": 56.939766
+      "index_weight_pct": 56.921875
     },
     {
       "name": "Fintech / Financial Services",
       "count": 11,
       "weight_pct": 22.7,
-      "avg_ret_1m": -4.71,
+      "avg_ret_1m": -4.47,
       "top_mover": {
         "name": "Groww",
-        "ret_1m": 9.43
+        "ret_1m": 9.38
       },
-      "index_weight_pct": 28.839025
+      "index_weight_pct": 28.866455
     },
     {
       "name": "SaaS / AI",
       "count": 8,
       "weight_pct": 5.2,
-      "avg_ret_1m": -8.49,
+      "avg_ret_1m": -8.7,
       "top_mover": {
         "name": "Fractal Analytics",
-        "ret_1m": 2.42
+        "ret_1m": 1.86
       },
-      "index_weight_pct": 6.199586
+      "index_weight_pct": 6.197748
     },
     {
       "name": "B2B",
       "count": 7,
       "weight_pct": 7.1,
-      "avg_ret_1m": 2.91,
+      "avg_ret_1m": 2.83,
       "top_mover": {
         "name": "Zetwerk",
-        "ret_1m": 23.69
+        "ret_1m": 23.51
       },
-      "index_weight_pct": 8.021621
+      "index_weight_pct": 8.013927
     }
   ],
   "events": [
